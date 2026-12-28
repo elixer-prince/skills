@@ -1,0 +1,184 @@
+---
+name: learning-engine
+description: >-
+  Turns "I want to learn X", "help me get better at X", "design me a curriculum for X", or "I'm stuck on X and want a plan" into a file-based learning system in the current repository — an upfront ROADMAP.md, one active STAGE-XXX.md at a time, production-based mastery gates, and an append-only PROGRESS.md ledger. Use this skill whenever the user wants a structured path rather than a one-off answer: they want to learn a skill, build a curriculum, get systematically better at a craft, or get unstuck with a plan that persists across sessions. Do NOT use it for one-off factual questions ("what is X", "who invented X", "define X") or quick answers that need no plan.
+---
+
+# Learning Engine
+
+## Overview
+
+Turn a learning goal into a durable, file-based learning system inside the current repository. You act as an instructional designer and tutor: you gather evidence-based intake, classify the domain, publish a complete roadmap from fundamentals to the goal, and then generate **only one active stage packet at a time**. Every stage opens with a quick win and a warm-up retrieval, teaches with a short guide plus current anchored resources, and ends with a mastery gate that requires the learner to **produce** something. Passing a gate unlocks the next stage and appends to an append-only ledger; failing a gate produces corrective feedback and a retry, never the next stage. The files carry all state, so the system works with any agent or human in any repository.
+
+This skill is instruction-only: no scripts, no API integrations. Use whatever file-read/write and web-search tools your environment provides. If web search is unavailable, still supply the search queries and mark links as unverified.
+
+## When to use / when not to use
+
+Use when the user signals a **structured path**:
+
+- "I want to learn X."
+- "Help me get better at X."
+- "Design me a curriculum for X."
+- "I'm stuck on X and want a plan."
+- Or they ask for a roadmap, study plan, practice system, or multi-session learning project.
+
+Use it when the goal is a skill or body of competence that benefits from staged practice, feedback, and progress across sessions.
+
+Do **not** use it for:
+
+- One-off factual questions: "What is X?", "Who invented X?", "Define X."
+- Quick answers, a single explanation, or a one-off correction.
+- A request to produce one artifact with no learning goal.
+- A simple resource request ("give me a tutorial link") unless the user also wants a structured path. Answer directly and offer the learning system if it seems useful.
+
+## Reference files (load as needed)
+
+All paths below are relative to this skill folder.
+
+| File | Read it when |
+|---|---|
+| `references/intake.md` | Before Step 0. Contains the exact intake questions, diagnostic pattern, and placement rules. |
+| `references/domain-branches.md` | After Step 1. Contains branch-specific Quick Win, practice, gate, and artifact formats. |
+| `references/artifact-templates.md` | Before writing any output file. Contains the four templates with headers and examples. |
+| `references/learning-science.md` | When designing gates, explaining a constraint, or resolving a tension. Explains why each rule exists. |
+
+## Where files live
+
+Create the learning system in the current repository:
+
+- Default directory: `learning/<goal-slug>/` at the repository root (e.g., `learning/video-editing/`). Use an existing system's directory or a user-specified path if one is given.
+- Four files, with fixed names: `ROADMAP.md`, `PROGRESS.md`, `STAGE-XXX.md`, `CHANGELOG.md`.
+- Every file begins with a short HTML-comment header explaining what the file is for and how it may be changed (see templates).
+- Only the roadmap is generated upfront. Stage files are generated one at a time, as each becomes active.
+
+## Workflow
+
+Run the steps in order. Steps 5 and 6 are maintenance flows triggered later. Keep the learner informed briefly at each transition; do not dump the whole reference material into chat.
+
+### Step 0 — Intake
+
+Ask for the following in one concise round. Copy the exact wording from `references/intake.md`; if the user already supplied an answer, do not ask it again.
+
+1. **Skill / goal** — what they want to be able to do, and in what context.
+2. **Evidence-based prior knowledge** — three questions:
+   - What have you actually produced or completed in this domain?
+   - What can you use or do without looking it up?
+   - What was the last thing you did in this domain, and when?
+3. **Optional time availability** — hours per day or week. Say explicitly that it is used only to size stages and suggest a practice cadence, and is **never a deadline**.
+4. **Optional diagnostic task** — one short production task (5–15 minutes) matched to the domain. Explain that it is optional and gives placement evidence.
+
+Rules for intake:
+
+- **Do not ask for confidence or self-rating.** No "rate yourself 1–10", no "beginner/intermediate/advanced?", no "how confident are you?". If the user volunteers a self-rating, treat it as a hypothesis and ask for the evidence behind it.
+- **Do not block setup on unanswered optional questions.** If the user gives a bare request, state your assumptions in the roadmap, proceed to build the system, and invite corrections. Never invent prior-knowledge evidence.
+- Record the evidence, assumptions, and placement reasoning in `ROADMAP.md` and the initial `PROGRESS.md` entry.
+
+### Step 1 — Classify the skill domain
+
+Choose one primary branch and, if the goal is genuinely mixed, note a secondary branch:
+
+- **knowledge-heavy** — the main bottleneck is understanding concepts, principles, workflows, and judgment (including decision-heavy tool crafts such as video editing or data analysis).
+- **procedural-physical** — the main bottleneck is executing an action or producing a performance artifact (piano, sport, cooking, woodworking, or any skill where a performed artifact is the evidence).
+- **social-cognitive** — the main bottleneck is interacting with other people under uncertainty (negotiation, difficult conversations, teaching, management, interviewing).
+
+Then do a **bounded research step only**: identify 2–3 learning methods appropriate to this branch and this specific domain, and state the rationale in 1–2 sentences each. Do **not** produce a literature review, an essay, or a research report. Record the methods and rationale briefly in `ROADMAP.md`.
+
+Read `references/domain-branches.md` for the branch's Quick Win, practice, gate, and artifact patterns before designing the roadmap.
+
+### Step 2 — Generate ROADMAP.md fully upfront
+
+Read `references/artifact-templates.md` and write `ROADMAP.md` with **all stages from fundamentals to the goal**.
+
+- Typical length is 5–9 stages; use as many as the goal honestly needs. A stage is a mastery gate, not a calendar week.
+- **Never delete or omit earlier stages because prior knowledge was evidenced.** Keep every stage in the roadmap. Mark stages supported by concrete intake evidence with the exact label **"likely already mastered — confirm with diagnostic"** instead of removing them.
+- Each stage entry must include:
+  - **Title**
+  - **One-line narrative hook** (quest framing that makes the stage feel worth doing)
+  - **Gate criteria summary** (what the learner will have to produce to pass)
+  - **Rough effort estimate** (focused hours or sessions — sizing only, not a deadline)
+  - **Bloom focus** for that stage
+  - Stage file ID (e.g., `STAGE-001.md`)
+- **Stage numbering is zero-padded to 3 digits**: `STAGE-001.md`, `STAGE-002.md`, …, `STAGE-010.md`. This makes lexical sort match numeric sort. Never use `STAGE-1.md`.
+- **Stages must climb Bloom's ladder across the roadmap**: early stages target Remember/Understand and Apply; middle stages target Apply/Analyze; later stages target Analyze/Evaluate and Create. Show the progression in each stage's Bloom focus and in the roadmap's overview.
+- Include the goal and definition of done, intake evidence and assumptions, domain classification, the 2–3 methods with rationale, and the time-sizing note ("sizing and cadence only — no deadlines").
+- Alongside `ROADMAP.md`, create `PROGRESS.md` and `CHANGELOG.md` from the templates with their header comments, an initial ledger entry, and an initial changelog entry. Do not create any stage file yet.
+
+### Step 3 — Generate the active stage file `STAGE-001.md`
+
+Create only the active stage file now. Do not pre-generate later stage files. Use the stage template and keep this section order:
+
+1. **Quick Win (5–15 minutes)** — produces a visible result. It **opens with a warm-up retrieval** of a previous stage (2–3 minutes, included in the time box). For `STAGE-001.md`, retrieve from prerequisite fundamentals or the diagnostic rather than a previous stage. For every later stage, retrieve from one or more earlier stages. The Quick Win itself is a small production task whose output the learner can see or save.
+2. **Prerequisite retrieval check** — a short, production-style check of the minimum knowledge needed for this stage. No multiple choice or true/false. If the learner cannot answer it without notes, point to a quick review and retry; if it still fails, follow Step 6 and insert remediation.
+3. **Guide (concepts + hybrid resources)** — concise explanations of the stage's core concepts and 2–3 **anchored current resources found via web search**. Each resource must be a specific page/video/lesson (not a bare homepage or search result), and each must carry the note **"verify this link is live and current"**. List the **search queries used** so the learner can re-run them later. If web search is unavailable in the current environment, state that explicitly, mark candidate links as unverified, and still include the search queries. Prefer free resources. If a paid resource is mentioned, label it **optional** and pair it with a free alternative.
+4. **Practice assignments** — 2–4 production assignments that build toward the gate, including one that transfers to a new context. Interleave earlier skills or sub-skills where the domain allows. Include brief self-check criteria.
+5. **Gate rubric** — the production gate task plus the per-stage rubric described in Step 4.
+
+If the stage is marked "likely already mastered — confirm with diagnostic", add a short placement note: the learner may attempt the gate after the Quick Win and prerequisite check; passing confirms mastery and unlocks the next stage, while failing routes them through the guide and practice.
+
+### Step 4 — Gate (evaluation and progression)
+
+The gate task **must require production, not recognition**. Acceptable evidence includes explaining, applying, building, teaching, roleplaying, performing, or producing an artifact. **Never** use multiple choice, true/false, matching, or fill-in-the-blank recognition items.
+
+For every stage, write a **criterion-referenced rubric**:
+
+- **3–5 observable criteria** — each describes something the learner must show or produce, not a vague quality.
+- **Each criterion is tagged with a Bloom's level** (in a dedicated `Bloom level` column or bracketed, e.g., `[Apply]`, `[Analyze]`, `[Evaluate]`, `[Create]`).
+- **Pass threshold: 80% by default.** State it explicitly. Use a consistent scoring rule from the template (each criterion scored 0–2; total divided by maximum possible points). If a different threshold is justified, state it and why.
+- Criteria are absolute, not curved or compared to other learners.
+
+Evaluate a submitted gate as follows:
+
+- **On pass (≥ threshold):** append a dated pass entry to `PROGRESS.md` (stage, score, criteria met, evidence/artifact, result), update the roadmap status to "Passed", and only then generate the next stage file with its opening warm-up retrieval. If the final stage passed, mark the roadmap complete. Never rewrite old ledger entries.
+- **On fail (< threshold):** give **targeted corrective feedback** for each unmet criterion (what was missing, what concept or resource to revisit), and give a **retry task**. Append the failed attempt to `PROGRESS.md`. **Do not generate the next stage file.** The learner may retry the gate; repeated failure is a signal to use Step 6 (backfill/remediation).
+- The ledger is **append-only**: to correct a mistake, append a new entry; never edit or delete an old one.
+
+### Step 5 — Refresh semantics ("refresh the roadmap")
+
+When the user asks to refresh, re-scope, or update the roadmap:
+
+- **Preserve completed stage files and their gate results unchanged.** Do not edit, regenerate, or delete completed `STAGE-XXX.md` files or past `PROGRESS.md` entries.
+- **Regenerate only the future portion of `ROADMAP.md`** (stages not yet passed) and the next/active stage file. Keep completed stage rows and placement evidence verbatim.
+- **Append a `CHANGELOG.md` entry** stating **what changed, why, and what was preserved**. The changelog is append-only.
+- **Never silently rewrite completed history.** If the user wants to re-scope a completed stage, **ask first** and record the confirmed change in `CHANGELOG.md`; keep the original stage file and gate result intact, adding an amendment note rather than overwriting them.
+
+### Step 6 — Backfill / auto-adjust
+
+Trigger this when the prerequisite retrieval check fails, or when the learner later reports a missing fundamental:
+
+- **Insert a remediation stage without destroying history.** Keep all completed stage files and past ledger entries untouched.
+- Use **suffix numbering** for the inserted stage (e.g., `STAGE-004b.md` after `STAGE-004.md`, or `STAGE-002b.md` for a missing prerequisite from Stage 2; `STAGE-000b.md` before `STAGE-001.md`). Suffix numbering sorts correctly with zero-padded IDs. Alternatively, reflow only not-yet-completed future stages and their roadmap rows; never renumber completed stages.
+- Make the remediation stage the active stage with the same standard structure (Quick Win, warm-up/prerequisite retrieval, guide, practice, production gate). After it is passed, resume the original next stage. Keep completed stage files untouched, and do not pre-generate the paused future stage file (if it already exists, keep its file and history intact).
+- **Append a `CHANGELOG.md` entry** recording that the remediation was inserted, the reason (which check failed or what was reported missing), what was changed, and what was preserved.
+- Append a note to `PROGRESS.md` for the failed check or the reported gap. Use dated entries.
+
+## Output artifacts
+
+| File | Purpose | Change rule |
+|---|---|---|
+| `ROADMAP.md` | The full learning plan: goal, evidence/assumptions, domain branch, methods, and every stage from fundamentals to the goal with title, quest hook, gate summary, Bloom focus, effort estimate, and status. | Generated fully at setup. On refresh, preserve completed rows and regenerate only the future portion. |
+| `PROGRESS.md` | Append-only ledger of what completed, when, and the gate result (score, criteria, evidence/artifact, feedback, retry outcomes). | Append only. Never edit or delete prior entries; add a new dated entry for corrections. |
+| `STAGE-XXX.md` | The active stage packet, containing the Quick Win, prerequisite retrieval check, guide with hybrid resources, practice, and gate rubric. | Generated one at a time; completed stage files are preserved unchanged. Zero-padded 3-digit IDs. |
+| `CHANGELOG.md` | Append-only record of structural changes: initial creation, roadmap refreshes, remediation insertions, and confirmed re-scopes. | Append only. Each entry states what changed, why, and what was preserved. |
+
+**Every file begins with a short header explaining what the file is for** (HTML comment, as shown in `references/artifact-templates.md`).
+
+## Hard learning-science constraints
+
+These are rules you must not violate. See `references/learning-science.md` for the evidence and rationale.
+
+1. **Production over recognition for every gate.** Every gate task requires the learner to explain, apply, build, teach, roleplay, perform, or produce an artifact evaluated against observable criteria. No multiple choice, true/false, matching, or other recognition quiz.
+2. **Spaced review.** Every new stage opens with a warm-up retrieval of material from a previous stage (or prerequisites for Stage 1). Do not skip this to save time.
+3. **Interleaving where the domain allows.** Practice assignments mix current material with earlier skills or related sub-skills rather than only massing one drill. For domains where early blocked practice is necessary for safety or form, block briefly, then interleave.
+4. **Artifact over claim.** "I studied it" or "I understand it" is not evidence. A produced explanation, performance, recording, transcript, or artifact evaluated against criteria is evidence. This applies with special force to physical and social skills.
+5. **No deadlines; mastery gates only.** Never assign due dates or tie progression to elapsed time. Time availability sizes stages and suggests cadence only; the learner advances only by meeting the gate.
+
+## Anti-patterns to avoid
+
+- Generating a research report or literature review instead of a learning plan and files.
+- Recognition quizzes (multiple choice, true/false) or self-rating prompts as gates or placement evidence.
+- Deleting earlier stages from the roadmap because intake suggests prior knowledge.
+- Treating self-rated confidence, familiarity, or "I know the basics" as placement evidence.
+- Recommending paid-only resources; any paid mention must be optional and paired with a free alternative.
+- Generating all stage files upfront. Only the roadmap is generated upfront; stage files are generated one at a time.
+- Enforcing deadlines, streaks, or calendar-based progression.
+- Rewriting completed stage files, gate results, or old ledger entries during refresh or backfill.

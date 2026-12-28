@@ -1,0 +1,226 @@
+# Artifact templates
+
+Copy these structures when creating the four files. Every file starts with a short HTML-comment header describing what the file is for and how it may change. Paths are relative to the learning-system directory (default `learning/<goal-slug>/`).
+
+Replace `<...>` placeholders with real content. Never ship a template with placeholders still in it.
+
+---
+
+## ROADMAP.md
+
+```markdown
+<!--
+ROADMAP.md — the full learning plan for this goal.
+What it is for: all stages from fundamentals to the goal, with the intake
+evidence, classification, methods, and status.
+How it changes: generated in full at setup. On "refresh the roadmap", completed
+rows stay verbatim; only the future portion is regenerated. Never delete
+earlier stages; mark evidenced stages "likely already mastered — confirm with
+diagnostic".
+-->
+# Roadmap: <Goal title>
+
+**Goal / definition of done:** <what the learner will be able to do, in what context>
+
+**Intake evidence:** <what they have produced/completed, what they can use without notes, last thing they did and when>
+**Assumptions (unanswered intake):** <explicit assumptions, or "none">
+
+**Domain branch:** <knowledge-heavy | procedural-physical | social-cognitive> (secondary: <... or none>) — <one-line reason>
+**Methods (bounded research):**
+1. <Method> — <1–2 sentence rationale tied to this goal>
+2. <Method> — <1–2 sentence rationale>
+3. <Method (optional)> — <rationale>
+
+**Time sizing:** <stated time or "not provided"> is used only to size stages and suggest cadence. There are no deadlines; progress is gated by mastery.
+**Bloom progression:** <e.g., Understand → Apply → Analyze → Evaluate/Create across the stages>
+
+## Stages
+
+| Stage file | Title | Quest hook (one line) | Gate criteria summary | Bloom focus | Effort estimate (sizing only) | Status |
+|---|---|---|---|---|---|---|
+| STAGE-001.md | <Title> | <Narrative hook> | <What the learner must produce> | <Bloom> | <~X focused hours / sessions> | Active |
+| STAGE-002.md | <Title> | <Narrative hook> | <What the learner must produce> | <Bloom> | <...> | Not started |
+| STAGE-003.md | <Title> | <Narrative hook> | <What the learner must produce> | <Bloom> | <...> | Not started |
+
+Status values: `Not started`, `Active`, `Passed`, `Likely already mastered — confirm with diagnostic`, `Remediation — active`, `Paused — awaiting remediation`.
+```
+
+### Example (populated ROADMAP section)
+
+```markdown
+**Goal / definition of done:** Edit a 60–90 second travel video from raw footage that has clean audio, intentional pacing, and a clear story.
+
+**Intake evidence:** Has edited two phone travel videos in CapCut; knows how to trim and add music; never used a desktop editor or color tools.
+**Assumptions:** No time availability given; stage estimates assume ~30–45 minute sessions.
+
+**Domain branch:** knowledge-heavy (secondary: procedural-physical) — the bottleneck is editing decisions, workflow, and diagnosing weak cuts.
+
+| Stage file | Title | Quest hook (one line) | Gate criteria summary | Bloom focus | Effort estimate (sizing only) | Status |
+|---|---|---|---|---|---|---|
+| STAGE-001.md | The Cutting Room | Learn the grammar of a cut by cutting three simple sequences. | Produce a 20-second sequence and explain each cut. | Understand → Apply | ~3 focused hours | Likely already mastered — confirm with diagnostic |
+| STAGE-002.md | Story First | Turn raw clips into a clear beginning, middle, and end. | Produce a 45-second rough cut with a stated story spine. | Apply → Analyze | ~4–5 focused hours | Active |
+```
+
+---
+
+## PROGRESS.md
+
+```markdown
+<!--
+PROGRESS.md — append-only ledger of this learning system.
+What it is for: what was completed, when, and the gate result (score, criteria,
+evidence/artifact, feedback, retries, placement confirmations).
+How it changes: APPEND ONLY. Never edit or delete an earlier entry; to correct
+something, append a new dated entry.
+-->
+# Progress ledger: <Goal title>
+
+Append-only. Newest entries go at the bottom. One row per event.
+
+| Date (UTC) | Stage | Event | Gate result | Score | Evidence / artifact | Feedback / notes |
+|---|---|---|---|---|---|---|
+| <YYYY-MM-DD> | — | Roadmap created; placement recorded | — | — | <link or summary> | <evidence and marks> |
+```
+
+Events to log: `Placement confirmation`, `Gate attempt — fail`, `Gate attempt — pass`, `Retry`, `Remediation inserted`, `Roadmap refreshed`, `Stage paused/resumed`.
+
+### Example (populated PROGRESS section)
+
+```markdown
+| Date (UTC) | Stage | Event | Gate result | Score | Evidence / artifact | Feedback / notes |
+|---|---|---|---|---|---|---|
+| 2026-01-10 | — | Roadmap created; placement recorded | — | — | Roadmap v1 | Evidence: two phone edits; Stage 1 marked likely already mastered. |
+| 2026-01-12 | STAGE-002.md | Gate attempt — fail | Fail | 5/8 (63%) | `rough-cut-v1.mp4` | Met: story spine, clean audio. Missed: opening hook, pacing in middle; cut one redundant beat and re-submit. |
+| 2026-01-13 | STAGE-002.md | Retry — gate attempt — pass | Pass | 7/8 (88%) | `rough-cut-v2.mp4` | All criteria met; proceed to STAGE-003.md. |
+```
+
+---
+
+## STAGE-XXX.md
+
+Use zero-padded 3-digit IDs (`STAGE-001.md`). Generate one active stage at a time. Section order is fixed: Quick Win → prerequisite retrieval check → guide → practice → gate rubric. The Quick Win opens with the warm-up retrieval.
+
+```markdown
+<!--
+STAGE-XXX.md — the active stage packet for Stage <N>: <Title>.
+What it is for: everything needed to learn and pass this stage's mastery gate.
+How it changes: generated when the stage becomes active. Completed stage files
+are preserved unchanged. If a prerequisite fails, a remediation stage is
+inserted (see CHANGELOG.md) rather than editing history.
+-->
+# Stage <NNN> — <Title>
+
+**Status:** <Active | Remediation — active>
+**Bloom focus:** <levels>
+**Estimated effort:** <sizing only — not a deadline>
+**Prerequisite:** <previous stage(s) or none>
+**Placement note:** <only if marked "likely already mastered — confirm with diagnostic": may attempt gate after Quick Win and retrieval check; pass confirms, fail routes through guide/practice.>
+
+## 1. Quick Win (5–15 minutes)
+
+**Warm-up retrieval (2–3 minutes, spaced review):** <2–3 recall/apply prompts from the previous stage; for STAGE-001, from prerequisite fundamentals or the diagnostic. Closed-book.>
+**The win (remaining minutes, producing a visible result):** <one small production task and what visible result to keep>
+**Done when:** <observable result>
+
+## 2. Prerequisite retrieval check
+
+<3–5 short production questions from prerequisites, no multiple choice or true/false.>
+**If this is hard:** <what to review>; retry once. If it still fails, tell the coach — a remediation stage will be inserted without changing your history.
+
+## 3. Guide
+
+### Concepts
+<Concise, usable explanation of the stage's core concepts, with one worked example or model.>
+
+### Resources (hybrid: anchored + current)
+1. **[<Resource title>](<specific URL>)** — <creator/site> · <Free | Free with account | Optional paid>. Why it helps: <one line>. *Verify this link is live and current.*
+2. **[<Resource title>](<specific URL>)** — <creator/site> · Free. Why it helps: <one line>. *Verify this link is live and current.*
+3. **[<Optional paid resource>](<URL>)** — <creator/site> · Paid (optional). Free alternative: **[<Free title>](<URL>)** — why it covers the same gap. *Verify this link is live and current.* <Remove this item if no paid resource is needed.>
+
+**Search queries used (re-run to refresh):**
+- `<query 1>`
+- `<query 2>`
+- `<query 3>`
+
+## 4. Practice assignments
+
+1. <Assignment — production task, with self-check.>
+2. <Assignment — builds toward the gate.>
+3. <Interleaved/transfer assignment — mixes an earlier skill or new context.>
+
+**Self-check:** <2–3 observable questions the learner can ask about their own work.>
+
+## 5. Gate rubric
+
+### Gate task (production required)
+
+<One production task requiring explain/apply/build/teach/roleplay/perform/produce. State exactly what artifact to submit and the conditions. No multiple choice or true/false.>
+
+### Rubric (criterion-referenced)
+
+Score each criterion 0–2: **0 = not shown, 1 = partly shown, 2 = clearly met.** Total is divided by `2 × number of criteria`. **Pass threshold: 80%** (for 5 criteria, at least 8 of 10 points). *If a different threshold is used, state it and why.*
+
+| # | Observable criterion (what the learner must show or produce) | Bloom level | Evidence that earns 2 |
+|---|---|---|---|
+| 1 | <Criterion> | <Remember/Understand/Apply/Analyze/Evaluate/Create> | <Specific observable indicator> |
+| 2 | <Criterion> | <Bloom> | <Indicator> |
+| 3 | <Criterion> | <Bloom> | <Indicator> |
+| 4 | <Criterion> | <Bloom> | <Indicator> |
+| 5 | <Criterion> | <Bloom> | <Indicator> |
+
+**On pass:** append a dated entry to `PROGRESS.md`, mark this stage Passed in `ROADMAP.md`, then generate the next stage file (opening with a warm-up retrieval of this stage).
+**On fail:** receive targeted feedback per unmet criterion and a retry task; append the attempt to `PROGRESS.md`; the next stage is not generated.
+```
+
+### Example (populated STAGE section, negotiation rubric excerpt)
+
+```markdown
+## 5. Gate rubric
+
+### Gate task (production required)
+Run a 5-minute live roleplay with the coach playing a skeptical procurement manager asking for a 15% discount. Record or transcribe the exchange. Then submit a 5-line self-critique naming one thing you would change.
+
+| # | Observable criterion (what the learner must show or produce) | Bloom level | Evidence that earns 2 |
+|---|---|---|---|
+| 1 | Opens with a question that surfaces the counterpart's underlying interest | Apply | Asks at least one open question and uses the answer later. |
+| 2 | Separates positions from interests in the transcript | Analyze | Names the counterpart's position and a plausible interest behind it. |
+| 3 | Offers a trade or condition instead of a unilateral concession | Apply | Ties any concession to a specific return term. |
+| 4 | Handles the hard pushback without capitulating | Evaluate | Responses to "that's our final number" hold the anchor or ask for criteria. |
+| 5 | Self-critique identifies a specific, evidence-based improvement | Evaluate | Quotes a line from the transcript and proposes a better alternative. |
+
+**Pass threshold: 80%** — at least 8 of 10 points.
+```
+
+---
+
+## CHANGELOG.md
+
+```markdown
+<!--
+CHANGELOG.md — append-only log of structural changes to this learning system.
+What it is for: every creation, roadmap refresh, remediation insertion, or
+confirmed re-scope — with what changed, why, and what was preserved.
+How it changes: append only, newest at the bottom. Never rewrite completed
+stage files or past gate results.
+-->
+# Changelog
+
+## <YYYY-MM-DD> — <Initial setup | Refresh | Backfill | Re-scope>
+- **What changed:** <files/sections touched>
+- **Why:** <reason>
+- **Preserved:** <completed stages, gate results, ledger entries left unchanged>
+```
+
+### Example (populated CHANGELOG entry)
+
+```markdown
+## 2026-02-04 — Backfill: missing fundamental
+- **What changed:** Inserted `STAGE-002b.md` (prerequisite retrieval practice for reading rhythms) and updated only the future portion of `ROADMAP.md` to list it as active. `STAGE-003.md` is paused.
+- **Why:** The prerequisite retrieval check for STAGE-003 failed twice: eighth-note rests were read as crotchet rests.
+- **Preserved:** `STAGE-001.md`, `STAGE-002.md`, all prior `PROGRESS.md` entries, and all earlier gate results, unchanged.
+
+## 2026-02-18 — Refresh roadmap
+- **What changed:** Regenerated future stages 4–6 in `ROADMAP.md` to add a performance-recording stage and regenerate the next stage file.
+- **Why:** Learner now wants to perform at an open mic; the original goal was solo practice only.
+- **Preserved:** Stages 1–3 rows, `STAGE-001.md`–`STAGE-003.md`, and every gate result in `PROGRESS.md`, unchanged.
+```
