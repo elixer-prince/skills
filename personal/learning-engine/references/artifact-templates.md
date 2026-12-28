@@ -1,6 +1,6 @@
 # Artifact templates
 
-Copy these structures when creating the four files. Every file starts with a short HTML-comment header describing what the file is for and how it may change. Paths are relative to the learning-system directory (default `learning/<goal-slug>/`).
+Copy these structures when creating the learning-system files. Every file starts with a short HTML-comment header describing what the file is for and how it may change. Paths are relative to the learning-system directory (default `learning/<goal-slug>/`). The agent should create the files directly when possible; if not, give the learner the exact repository-relative path and the complete copy-ready contents rather than only telling them to add headings.
 
 Replace `<...>` placeholders with real content. Never ship a template with placeholders still in it.
 
@@ -24,6 +24,7 @@ diagnostic".
 
 **Intake evidence:** <what they have produced/completed, what they can use without notes, last thing they did and when>
 **Assumptions (unanswered intake):** <explicit assumptions, or "none">
+**Unfamiliar topics or terms:** <what the learner identified as new/unclear, or "none reported">
 
 **Domain branch:** <knowledge-heavy | procedural-physical | social-cognitive> (secondary: <... or none>) — <one-line reason>
 **Methods (bounded research):**
@@ -118,19 +119,19 @@ inserted (see CHANGELOG.md) rather than editing history.
 
 ## 1. Quick Win (5–15 minutes)
 
-**Warm-up retrieval (2–3 minutes, spaced review):** <2–3 recall/apply prompts from the previous stage; for STAGE-001, from prerequisite fundamentals or the diagnostic. Closed-book.>
-**The win (remaining minutes, producing a visible result):** <one small production task and what visible result to keep>
+**Warm-up retrieval (2–3 minutes, spaced review):** <2–3 recall/apply prompts from the previous stage; for STAGE-001, only from prerequisites the learner has evidenced or the completed diagnostic. If nothing has been taught or evidenced yet, say no prior knowledge is required, show a tiny model/orientation, and invite a low-stakes attempt where "not sure" is acceptable; do not score this as failure.>
+**The win (remaining minutes, producing a visible result):** <one small production task and what visible result to keep. For STAGE-001, make this a scaffolded first slice rather than a polished end-goal deliverable.>
 **Done when:** <observable result>
 
 ## 2. Prerequisite retrieval check
 
-<3–5 short production questions from prerequisites, no multiple choice or true/false.>
-**If this is hard:** <what to review>; retry once. If it still fails, tell the coach — a remediation stage will be inserted without changing your history.
+<3–5 short production questions from prerequisites that are necessary for this stage, no multiple choice or true/false. For STAGE-001 with no known prerequisites, explicitly say "No prior knowledge is required" and use this space for a brief orientation plus a worked example, not a pass/fail test.>
+**If this is hard:** <plain-language explanation or worked example to review>; retry once. If a genuinely missing earlier prerequisite still blocks progress, tell the coach — a remediation stage will be inserted without changing your history.
 
 ## 3. Guide
 
 ### Concepts
-<Concise, usable explanation of the stage's core concepts, with one worked example or model.>
+<Concise, usable explanation of the stage's core concepts in short headed chunks, with one worked example or model. Use plain language, simple diagrams/tables when useful, explain unfamiliar terms on first use, and clearly label optional deeper theory. Avoid dense walls of text.>
 
 ### Resources (hybrid: anchored + current)
 1. **[<Resource title>](<specific URL>)** — <creator/site> · <Free | Free with account | Optional paid>. Why it helps: <one line>. *Verify this link is live and current.*
@@ -144,8 +145,10 @@ inserted (see CHANGELOG.md) rather than editing history.
 
 ## 4. Practice assignments
 
-1. <Assignment — production task, with self-check.>
-2. <Assignment — builds toward the gate.>
+For `STAGE-001`, start with one small, scaffolded component and keep the gate focused on the foundational outcomes taught in this stage. Build toward larger, multi-part deliverables across later stages.
+
+1. <Assignment — production task, with self-check. If it requires a saved file, specify its exact name and repository-relative path, then include a complete copy-ready template; otherwise allow a chat response or another accessible format.>
+2. <Assignment — builds toward the gate. Make the requested output and submission format explicit.>
 3. <Interleaved/transfer assignment — mixes an earlier skill or new context.>
 
 **Self-check:** <2–3 observable questions the learner can ask about their own work.>
@@ -154,7 +157,7 @@ inserted (see CHANGELOG.md) rather than editing history.
 
 ### Gate task (production required)
 
-<One production task requiring explain/apply/build/teach/roleplay/perform/produce. State exactly what artifact to submit and the conditions. No multiple choice or true/false.>
+<One production task requiring explain/apply/build/teach/roleplay/perform/produce. State exactly what artifact to submit and the conditions. If it is a saved file, give its exact name and repository-relative path and a complete copy-ready template; otherwise allow a chat response or another accessible format. No multiple choice or true/false.>
 
 ### Rubric (criterion-referenced)
 
@@ -209,6 +212,27 @@ stage files or past gate results.
 - **What changed:** <files/sections touched>
 - **Why:** <reason>
 - **Preserved:** <completed stages, gate results, ledger entries left unchanged>
+```
+
+---
+
+## GLOSSARY.md
+
+Create this file at setup. Add relevant specialist, technical, or otherwise unfamiliar terms used in the roadmap, active stage, resources, or coaching. Explain each term briefly the first time it appears; this glossary is a reference, not a substitute for in-context explanations. Keep terms alphabetized and do not add ordinary words solely to fill the list.
+
+```markdown
+<!--
+GLOSSARY.md — an alphabetical reference for unfamiliar or domain-specific terms.
+What it is for: plain-language definitions and contextual usage examples for
+terms used in this learning system.
+How it changes: add terms as they appear, keep the list alphabetized, and avoid
+duplicate entries. Explain terms in context as well as listing them here.
+-->
+# Glossary
+
+| Term (A–Z) | Plain-language definition | How it is used here |
+|---|---|---|
+| <Term> | <Short, clear definition> | <One sentence showing the term in this learning context.> |
 ```
 
 ### Example (populated CHANGELOG entry)

@@ -5,45 +5,48 @@ Use this reference in Step 0. The goal is placement based on **evidence of what 
 ## How to run intake
 
 - Ask the questions below in **one concise message** (numbered). Do not interrogate the learner one question at a time.
+- Reduce the writing burden: keep the goal prompt short and use a few clear, goal-relevant choices for questions where choices make answering easier. Allow multiple selections when experiences can overlap. Include **Other — write your own answer** where choices are offered, and a separate **Additional context (optional)** field under every choice question so a learner can explain any selection before sending. A choice never limits them to that answer.
+- Adapt choices to the learner's goal instead of reusing a fixed menu that assumes a particular subject. Include options such as **None yet** or **Not sure** where appropriate. Accept brief replies, selected labels, and fragments; do not require polished paragraphs.
+- Keep the intake visually scannable and lightweight. Do not turn every question into a long form or require the learner to fill every context line.
 - If the learner's message already answers a question, do not ask it again; quote their evidence in your notes.
 - Ask for the optional items, but **do not block**: if the learner gives a bare request ("I want to learn video editing"), state your assumptions in `ROADMAP.md`, build the roadmap and active stage, and invite corrections. A usable system now beats an empty one.
 - Never invent evidence. With no evidence, no stage gets a "likely already mastered" mark.
 - Never ask for confidence, a self-rating, or a level label ("beginner / intermediate / advanced"). If the learner volunteers one, treat it as a hypothesis and ask what they have produced or can do without notes.
+- Treat observing, hearing about, or encountering a topic as exposure, not demonstrated knowledge. A learner saying a topic or term is unfamiliar is useful placement evidence: record it, do not infer mastery from context, and begin with the foundations they need.
+- Do not assume the learner knows the vocabulary in the intake or diagnostic. Explain necessary specialist terms briefly, and allow the learner to say "not sure" without it counting as a failed assessment.
 
 ## Exact intake questions
 
-Use this wording (adapt only the parenthetical examples):
+Use this compact structure, adapting the choices and examples to the learner's goal. Keep the goal itself open-ended enough for the learner to name what they want; use choices for the parts that benefit from them.
 
-1. **What do you want to be able to do?**
-   "What do you want to be able to do when this is working — and in what setting or for what kind of project? If you have a concrete outcome in mind, describe it."
+1. **Goal** — "What would you like to learn or be able to do? A short phrase is enough; add the setting or outcome if you already know it."
 
-2. **Evidence-based prior knowledge** (ask all three):
-   - "What have you actually produced or completed in this area? (finished projects, pieces, performances, documents, recordings, courses completed — anything you made or did.)"
-   - "What can you do or use in this area without looking it up? Give a specific example."
-   - "What was the last thing you did in this area, and when?"
+2. **Experience so far** — Offer a few concise, goal-relevant choices; for example: "Which fit your experience so far? Choose any: made/completed something; practiced or performed it; studied it but haven't tried it yet; mostly observed or encountered it; haven't started; not sure; Other — write your own answer."
+   - Add a separate **Additional context (optional):** line. Invite a brief example of something made or done, what they can do without looking it up, or when they last tried it. A few words are enough; they can leave it blank.
 
-3. **Time availability (optional):**
-   "How much time could you realistically give this per day or week? This is only for sizing stages and suggesting a practice cadence — it is never a deadline, and you can skip it."
+3. **Time availability (optional):** Offer simple ranges or concise choices appropriate to the goal, plus **Other** and **Prefer not to say**. Make clear that time is only for sizing stages and suggesting practice cadence, never a deadline. Accept a short written estimate instead of a choice. Add a separate **Additional context (optional):** field for constraints or preferences.
 
-4. **Diagnostic task (optional):**
-   "If you're up for it, here is a short optional diagnostic task (about 5–15 minutes): [task]. Trying it gives me concrete placement evidence; skipping it just means we confirm placement at the stage's prerequisite check."
+4. **Tiny diagnostic (optional):** Offer **Try it** / **Skip for now**, and only include a task if a small sample would help placement. Keep it to one approachable action that takes about 3–5 minutes, can be answered in chat or another convenient format, and checks one foundational target. State that skipping is fine and placement can be confirmed in Stage 1. Add a separate **Additional context (optional):** field so the learner can clarify their choice.
+
+When choices are presented as plain text rather than an interactive selector, use a compact response cue such as `Experience: [selected choices]` and `Additional context (optional): ...`. Do not require the learner to copy a template if they can answer naturally.
 
 ## Diagnostic task pattern
 
-Write **one small production task** matched to the domain branch. The learner must produce something — an explanation, a recording, a draft, a roleplay opening, a description of an attempt. No multiple choice, no true/false, no self-rating.
+Write **one tiny, low-stakes production sample** matched to the domain branch. The learner produces a small piece of evidence — a brief explanation, one micro-attempt, a short roleplay opening, or a description of an attempt. It is an invitation, not an assignment or a test of readiness. Do not ask for a complete, polished, multi-part deliverable (for example, an entire lesson plan) just to establish initial placement; sample one small foundational target instead. No multiple choice, no true/false, no self-rating.
 
 Properties:
 
-- Takes 5–15 minutes.
-- Targets the core outcome of the first one or two roadmap stages.
+- Takes about 3–5 minutes.
+- Targets one small foundational outcome, not several topics or a whole project.
 - Can be answered in text, audio, video, a file, or a short written description of what they produced.
-- Is evaluated against the same observable criteria as the relevant stage gate (or a lighter version of them).
+- Requires no special file creation, elaborate preparation, or polished result; chat is fine.
+- Provides only tentative placement evidence and is not evaluated as a pass/fail gate.
 
 Templates by branch:
 
-- **Knowledge-heavy:** "Without looking anything up, explain [foundational concept] in your own words and apply it to [a small new case]. Paste your answer."
-- **Procedural-physical:** "Do [one foundational micro-task] for 5–10 minutes and record it. If you can't record, write five lines: what you produced, what you intended, and what went wrong."
-- **Social-cognitive:** "Write or record a 60–90 second opening for [a realistic scenario], then note one thing you would do differently."
+- **Knowledge-heavy:** "In a sentence or two, explain [one foundational idea] in your own words, or say what part is new to you."
+- **Procedural-physical:** "Try [one safe, foundational micro-action] once; recording is optional. You can instead describe what you tried."
+- **Social-cognitive:** "Write or say one opening line for [a simple realistic scenario], or tell me what you would want to ask first."
 
 ## Interpreting answers into placement
 
