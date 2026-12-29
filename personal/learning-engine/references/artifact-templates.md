@@ -99,7 +99,7 @@ Events to log: `Placement confirmation`, `Gate attempt — fail`, `Gate attempt 
 
 ## STAGE-XXX.md
 
-Use zero-padded 3-digit IDs (`STAGE-001.md`). Generate one active stage at a time. The five instructional sections stay in this order: Quick Win → prerequisite retrieval check → guide → practice → gate rubric. Add a Resource quick links index near the top and the full References list after the gate rubric. The Quick Win opens with the warm-up retrieval.
+Use zero-padded 3-digit IDs (`STAGE-001.md`). Generate one active stage at a time. The five instructional sections stay in this order: Quick Win → prerequisite retrieval check → guide → practice → gate rubric. Add a linked Table of contents & progress near the top and the complete References list after the gate rubric. The Table of contents & progress links to each activity section and stores its completion state with Markdown checkboxes; it is not a resource list. Link resources in context in the guide and list them in References. The Quick Win opens with the warm-up retrieval.
 
 ```markdown
 <!--
@@ -117,18 +117,30 @@ inserted (see [CHANGELOG.md](CHANGELOG.md)) rather than editing history.
 **Prerequisite:** <previous stage(s) or none>
 **Placement note:** <only if marked "likely already mastered — confirm with diagnostic": may attempt gate after Quick Win and retrieval check; pass confirms, fail routes through guide/practice.>
 
-## Resource quick links
+## Table of contents & progress
 
-- [<Resource title>](<specific URL>) — <short purpose or relevant section>
-- [<Resource title>](<specific URL>) — <short purpose or relevant section>
-- [<Free alternative title>](<specific URL>) — <include when a paid resource is listed>
+This is both navigation and the saved checklist for this stage. Check an activity only after it is completed or the learner confirms completion; leave unfinished activities unchecked. The `Stage passed` item is checked only after the gate passes. Keep these checkboxes current in this file so progress can be resumed from the saved file on another device when the learning-system directory is shared or synchronized.
+
+- [ ] [Stage passed](#gate-result)
+- [ ] [Warm-up retrieval](#warm-up-retrieval)
+- [ ] [Quick Win production](#quick-win-production)
+- [ ] [Prerequisite retrieval check](#2-prerequisite-retrieval-check)
+- [ ] [Guide review](#3-guide)
+- [ ] [Practice 1: <short title>](#practice-1)
+- [ ] [Practice 2: <short title>](#practice-2)
+- [ ] [Practice 3: <short title>](#practice-3)
 
 **Submitting work:** Unless you explicitly pause to ask for help or an answer, your next message after an activity is treated as your attempt at that activity. I will respond to the work you were asked to produce, not answer a question or request that is part of it. For example, a question you were asked to write is your submitted work; if you are meant to ask me a question, the activity will say so. After feedback, I will tell you the specific next step.
 
 ## 1. Quick Win (5–15 minutes)
 
-**Warm-up retrieval (2–3 minutes, spaced review):** <2–3 recall/apply prompts from the previous stage; for STAGE-001, only from prerequisites the learner has evidenced or the completed diagnostic. If nothing has been taught or evidenced yet, say no prior knowledge is required, show a tiny model/orientation, and invite a low-stakes attempt where "not sure" is acceptable; do not score this as failure.>
-**The win (remaining minutes, producing a visible result):** <one small production task and what visible result to keep. For STAGE-001, make this a scaffolded first slice rather than a polished end-goal deliverable.>
+### Warm-up retrieval
+
+<2–3 recall/apply prompts from the previous stage; for STAGE-001, only from prerequisites the learner has evidenced or the completed diagnostic. If nothing has been taught or evidenced yet, say no prior knowledge is required, show a tiny model/orientation, and invite a low-stakes attempt where "not sure" is acceptable; do not score this as failure.>
+
+### Quick Win production
+
+<One small production task and what visible result to keep. For STAGE-001, make this a scaffolded first slice rather than a polished end-goal deliverable.>
 **Done when:** <observable result>
 
 ## 2. Prerequisite retrieval check
@@ -141,7 +153,7 @@ inserted (see [CHANGELOG.md](CHANGELOG.md)) rather than editing history.
 ### Concepts
 <Concise, usable explanation of the stage's core concepts in short headed chunks, with one worked example or model. Use plain language, simple diagrams/tables when useful, explain unfamiliar terms on first use, and clearly label optional deeper theory. Avoid dense walls of text.>
 
-When a concept or instruction relies on a resource, link its natural title or phrase directly to the specific page. Do not leave a named resource as plain text or make the learner scroll to the References list to open it. Every resource linked in the guide must also appear in the Resource quick links index and the complete References list.
+When a concept or instruction relies on a resource, link its natural title or phrase directly to the specific page. Do not leave a named resource as plain text or make the learner scroll to the References list to open it. Every resource linked in the guide must also appear in the complete References list.
 
 **Search queries used (re-run to refresh):**
 - `<query 1>`
@@ -152,9 +164,19 @@ When a concept or instruction relies on a resource, link its natural title or ph
 
 For `STAGE-001`, start with one small, scaffolded component and keep the gate focused on the foundational outcomes taught in this stage. Build toward larger, multi-part deliverables across later stages.
 
-1. <Assignment — production task, with self-check. If it requires a saved file, specify its exact name and repository-relative path, then include a complete copy-ready template; otherwise allow a chat response or another accessible format.>
-2. <Assignment — builds toward the gate. Make the requested output and submission format explicit.>
-3. <Interleaved/transfer assignment — mixes an earlier skill or new context.>
+### Practice 1
+
+<Assignment — production task, with self-check. If it requires a saved file, specify its exact name and repository-relative path, then include a complete copy-ready template; otherwise allow a chat response or another accessible format.>
+
+### Practice 2
+
+<Assignment — builds toward the gate. Make the requested output and submission format explicit.>
+
+### Practice 3
+
+<Interleaved/transfer assignment — mixes an earlier skill or new context.>
+
+Include one matching checkbox link in the Table of contents & progress for every assignment heading actually included; remove unused sample headings or add matching links and headings when there are 2 or 4 assignments. Put any assignment-specific self-check under that assignment's heading.
 
 **Self-check:** <2–3 observable questions the learner can ask about their own work.>
 
@@ -175,6 +197,8 @@ Score each criterion 0–2: **0 = not shown, 1 = partly shown, 2 = clearly met.*
 | 3 | <Criterion> | <Bloom> | <Indicator> |
 | 4 | <Criterion> | <Bloom> | <Indicator> |
 | 5 | <Criterion> | <Bloom> | <Indicator> |
+
+### Gate result
 
 **On pass:** append a dated entry to [PROGRESS.md](PROGRESS.md), mark this stage Passed in [ROADMAP.md](ROADMAP.md), then generate the next stage file (opening with a warm-up retrieval of this stage).
 **On fail:** receive targeted feedback per unmet criterion and a retry task; append the attempt to [PROGRESS.md](PROGRESS.md); the next stage is not generated.
