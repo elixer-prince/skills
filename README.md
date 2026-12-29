@@ -14,4 +14,4 @@ Make `personal/learning-engine/` available to an AI agent that supports skills, 
 
 The Learning Engine creates a default `learning/<goal-slug>/` folder in the current repository. It starts with a complete roadmap and supporting progress files, then creates only the active stage. Advancement depends on producing evidence that meets the stage's mastery criteria; progress and artifacts stay in the repository across sessions.
 
-For its workflow, constraints, and reference material, see the [skill instructions](personal/learning-engine/SKILL.md). The skill's `references/` directory contains additional guidance loaded as needed.
+For its workflow, constraints, and reference material, see the [skill instructions](personal/learning-engine/SKILL.md). The skill's [references directory](personal/learning-engine/references/) contains additional guidance loaded as needed.

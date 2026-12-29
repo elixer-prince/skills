@@ -1,6 +1,6 @@
 # Artifact templates
 
-Copy these structures when creating the learning-system files. Every file starts with a short HTML-comment header describing what the file is for and how it may change. Paths are relative to the learning-system directory (default `learning/<goal-slug>/`). The agent should create the files directly when possible; if not, give the learner the exact repository-relative path and the complete copy-ready contents rather than only telling them to add headings.
+Copy these structures when creating the learning-system files. Every file starts with a short HTML-comment header describing what the file is for and how it may change. Paths are relative to the learning-system directory (default `learning/<goal-slug>/`). Link mentions of sibling learning-system files to their filenames so they open directly. The agent should create the files directly when possible; if not, give the learner the exact repository-relative path and the complete copy-ready contents rather than only telling them to add headings.
 
 Replace `<...>` placeholders with real content. Never ship a template with placeholders still in it.
 
@@ -39,9 +39,9 @@ diagnostic".
 
 | Stage file | Title | Quest hook (one line) | Gate criteria summary | Bloom focus | Effort estimate (sizing only) | Status |
 |---|---|---|---|---|---|---|
-| STAGE-001.md | <Title> | <Narrative hook> | <What the learner must produce> | <Bloom> | <~X focused hours / sessions> | Active |
-| STAGE-002.md | <Title> | <Narrative hook> | <What the learner must produce> | <Bloom> | <...> | Not started |
-| STAGE-003.md | <Title> | <Narrative hook> | <What the learner must produce> | <Bloom> | <...> | Not started |
+| [STAGE-001.md](STAGE-001.md) | <Title> | <Narrative hook> | <What the learner must produce> | <Bloom> | <~X focused hours / sessions> | Active |
+| [STAGE-002.md](STAGE-002.md) | <Title> | <Narrative hook> | <What the learner must produce> | <Bloom> | <...> | Not started |
+| [STAGE-003.md](STAGE-003.md) | <Title> | <Narrative hook> | <What the learner must produce> | <Bloom> | <...> | Not started |
 
 Status values: `Not started`, `Active`, `Passed`, `Likely already mastered — confirm with diagnostic`, `Remediation — active`, `Paused — awaiting remediation`.
 ```
@@ -58,8 +58,8 @@ Status values: `Not started`, `Active`, `Passed`, `Likely already mastered — c
 
 | Stage file | Title | Quest hook (one line) | Gate criteria summary | Bloom focus | Effort estimate (sizing only) | Status |
 |---|---|---|---|---|---|---|
-| STAGE-001.md | The Cutting Room | Learn the grammar of a cut by cutting three simple sequences. | Produce a 20-second sequence and explain each cut. | Understand → Apply | ~3 focused hours | Likely already mastered — confirm with diagnostic |
-| STAGE-002.md | Story First | Turn raw clips into a clear beginning, middle, and end. | Produce a 45-second rough cut with a stated story spine. | Apply → Analyze | ~4–5 focused hours | Active |
+| [STAGE-001.md](STAGE-001.md) | The Cutting Room | Learn the grammar of a cut by cutting three simple sequences. | Produce a 20-second sequence and explain each cut. | Understand → Apply | ~3 focused hours | Likely already mastered — confirm with diagnostic |
+| [STAGE-002.md](STAGE-002.md) | Story First | Turn raw clips into a clear beginning, middle, and end. | Produce a 45-second rough cut with a stated story spine. | Apply → Analyze | ~4–5 focused hours | Active |
 ```
 
 ---
@@ -90,16 +90,16 @@ Events to log: `Placement confirmation`, `Gate attempt — fail`, `Gate attempt 
 ```markdown
 | Date (UTC) | Stage | Event | Gate result | Score | Evidence / artifact | Feedback / notes |
 |---|---|---|---|---|---|---|
-| 2026-01-10 | — | Roadmap created; placement recorded | — | — | Roadmap v1 | Evidence: two phone edits; Stage 1 marked likely already mastered. |
-| 2026-01-12 | STAGE-002.md | Gate attempt — fail | Fail | 5/8 (63%) | `rough-cut-v1.mp4` | Met: story spine, clean audio. Missed: opening hook, pacing in middle; cut one redundant beat and re-submit. |
-| 2026-01-13 | STAGE-002.md | Retry — gate attempt — pass | Pass | 7/8 (88%) | `rough-cut-v2.mp4` | All criteria met; proceed to STAGE-003.md. |
+| 2026-01-10 | — | Roadmap created; placement recorded | — | — | [ROADMAP.md](ROADMAP.md) v1 | Evidence: two phone edits; Stage 1 marked likely already mastered. |
+| 2026-01-12 | [STAGE-002.md](STAGE-002.md) | Gate attempt — fail | Fail | 5/8 (63%) | `rough-cut-v1.mp4` | Met: story spine, clean audio. Missed: opening hook, pacing in middle; cut one redundant beat and re-submit. |
+| 2026-01-13 | [STAGE-002.md](STAGE-002.md) | Retry — gate attempt — pass | Pass | 7/8 (88%) | `rough-cut-v2.mp4` | All criteria met; proceed to [STAGE-003.md](STAGE-003.md). |
 ```
 
 ---
 
 ## STAGE-XXX.md
 
-Use zero-padded 3-digit IDs (`STAGE-001.md`). Generate one active stage at a time. Section order is fixed: Quick Win → prerequisite retrieval check → guide → practice → gate rubric. The Quick Win opens with the warm-up retrieval.
+Use zero-padded 3-digit IDs (`STAGE-001.md`). Generate one active stage at a time. The five instructional sections stay in this order: Quick Win → prerequisite retrieval check → guide → practice → gate rubric. Add a Resource quick links index near the top and the full References list after the gate rubric. The Quick Win opens with the warm-up retrieval.
 
 ```markdown
 <!--
@@ -107,7 +107,7 @@ STAGE-XXX.md — the active stage packet for Stage <N>: <Title>.
 What it is for: everything needed to learn and pass this stage's mastery gate.
 How it changes: generated when the stage becomes active. Completed stage files
 are preserved unchanged. If a prerequisite fails, a remediation stage is
-inserted (see CHANGELOG.md) rather than editing history.
+inserted (see [CHANGELOG.md](CHANGELOG.md)) rather than editing history.
 -->
 # Stage <NNN> — <Title>
 
@@ -116,6 +116,12 @@ inserted (see CHANGELOG.md) rather than editing history.
 **Estimated effort:** <sizing only — not a deadline>
 **Prerequisite:** <previous stage(s) or none>
 **Placement note:** <only if marked "likely already mastered — confirm with diagnostic": may attempt gate after Quick Win and retrieval check; pass confirms, fail routes through guide/practice.>
+
+## Resource quick links
+
+- [<Resource title>](<specific URL>) — <short purpose or relevant section>
+- [<Resource title>](<specific URL>) — <short purpose or relevant section>
+- [<Free alternative title>](<specific URL>) — <include when a paid resource is listed>
 
 ## 1. Quick Win (5–15 minutes)
 
@@ -126,17 +132,14 @@ inserted (see CHANGELOG.md) rather than editing history.
 ## 2. Prerequisite retrieval check
 
 <3–5 short production questions from prerequisites that are necessary for this stage, no multiple choice or true/false. For STAGE-001 with no known prerequisites, explicitly say "No prior knowledge is required" and use this space for a brief orientation plus a worked example, not a pass/fail test.>
-**If this is hard:** <plain-language explanation or worked example to review>; retry once. If a genuinely missing earlier prerequisite still blocks progress, tell the coach — a remediation stage will be inserted without changing your history.
+**If this is hard:** <plain-language explanation or worked example to review>; retry once. If a genuinely missing earlier prerequisite still blocks progress, tell the coach — a remediation stage will be inserted without changing your history (recorded in [CHANGELOG.md](CHANGELOG.md)).
 
 ## 3. Guide
 
 ### Concepts
 <Concise, usable explanation of the stage's core concepts in short headed chunks, with one worked example or model. Use plain language, simple diagrams/tables when useful, explain unfamiliar terms on first use, and clearly label optional deeper theory. Avoid dense walls of text.>
 
-### Resources (hybrid: anchored + current)
-1. **[<Resource title>](<specific URL>)** — <creator/site> · <Free | Free with account | Optional paid>. Why it helps: <one line>. *Verify this link is live and current.*
-2. **[<Resource title>](<specific URL>)** — <creator/site> · Free. Why it helps: <one line>. *Verify this link is live and current.*
-3. **[<Optional paid resource>](<URL>)** — <creator/site> · Paid (optional). Free alternative: **[<Free title>](<URL>)** — why it covers the same gap. *Verify this link is live and current.* <Remove this item if no paid resource is needed.>
+When a concept or instruction relies on a resource, link its natural title or phrase directly to the specific page. Do not leave a named resource as plain text or make the learner scroll to the References list to open it. Every resource linked in the guide must also appear in the Resource quick links index and the complete References list.
 
 **Search queries used (re-run to refresh):**
 - `<query 1>`
@@ -171,8 +174,14 @@ Score each criterion 0–2: **0 = not shown, 1 = partly shown, 2 = clearly met.*
 | 4 | <Criterion> | <Bloom> | <Indicator> |
 | 5 | <Criterion> | <Bloom> | <Indicator> |
 
-**On pass:** append a dated entry to `PROGRESS.md`, mark this stage Passed in `ROADMAP.md`, then generate the next stage file (opening with a warm-up retrieval of this stage).
-**On fail:** receive targeted feedback per unmet criterion and a retry task; append the attempt to `PROGRESS.md`; the next stage is not generated.
+**On pass:** append a dated entry to [PROGRESS.md](PROGRESS.md), mark this stage Passed in [ROADMAP.md](ROADMAP.md), then generate the next stage file (opening with a warm-up retrieval of this stage).
+**On fail:** receive targeted feedback per unmet criterion and a retry task; append the attempt to [PROGRESS.md](PROGRESS.md); the next stage is not generated.
+
+## References
+
+1. **[<Resource title>](<specific URL>)** — <creator/site>, <publication or update date if relevant>. <Why it supports this stage>. *Verify this link is live and current.*
+2. **[<Resource title>](<specific URL>)** — <creator/site>, <publication or update date if relevant>. <Why it supports this stage>. *Verify this link is live and current.*
+3. **[<Optional paid resource>](<specific URL>)** — <creator/site>. Paid, optional. Free alternative: **[<Free title>](<specific URL>)**. <Why they cover the same learning need>. *Verify both links are live and current.* <Remove this item if no paid resource is needed.>
 ```
 
 ### Example (populated STAGE section, negotiation rubric excerpt)
@@ -239,12 +248,12 @@ duplicate entries. Explain terms in context as well as listing them here.
 
 ```markdown
 ## 2026-02-04 — Backfill: missing fundamental
-- **What changed:** Inserted `STAGE-002b.md` (prerequisite retrieval practice for reading rhythms) and updated only the future portion of `ROADMAP.md` to list it as active. `STAGE-003.md` is paused.
+- **What changed:** Inserted [STAGE-002b.md](STAGE-002b.md) (prerequisite retrieval practice for reading rhythms) and updated only the future portion of [ROADMAP.md](ROADMAP.md) to list it as active. [STAGE-003.md](STAGE-003.md) is paused.
 - **Why:** The prerequisite retrieval check for STAGE-003 failed twice: eighth-note rests were read as crotchet rests.
-- **Preserved:** `STAGE-001.md`, `STAGE-002.md`, all prior `PROGRESS.md` entries, and all earlier gate results, unchanged.
+- **Preserved:** [STAGE-001.md](STAGE-001.md), [STAGE-002.md](STAGE-002.md), all prior [PROGRESS.md](PROGRESS.md) entries, and all earlier gate results, unchanged.
 
 ## 2026-02-18 — Refresh roadmap
-- **What changed:** Regenerated future stages 4–6 in `ROADMAP.md` to add a performance-recording stage and regenerate the next stage file.
+- **What changed:** Regenerated future stages 4–6 in [ROADMAP.md](ROADMAP.md) to add a performance-recording stage and regenerate the next stage file.
 - **Why:** Learner now wants to perform at an open mic; the original goal was solo practice only.
-- **Preserved:** Stages 1–3 rows, `STAGE-001.md`–`STAGE-003.md`, and every gate result in `PROGRESS.md`, unchanged.
+- **Preserved:** Stages 1–3 rows, [STAGE-001.md](STAGE-001.md)–[STAGE-003.md](STAGE-003.md), and every gate result in [PROGRESS.md](PROGRESS.md), unchanged.
 ```

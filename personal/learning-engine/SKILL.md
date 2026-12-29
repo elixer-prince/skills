@@ -37,10 +37,10 @@ All paths below are relative to this skill folder.
 
 | File | Read it when |
 |---|---|
-| `references/intake.md` | Before Step 0. Contains the exact intake questions, diagnostic pattern, and placement rules. |
-| `references/domain-branches.md` | After Step 1. Contains branch-specific Quick Win, practice, gate, and artifact formats. |
-| `references/artifact-templates.md` | Before writing any output file. Contains the learning-system file templates with headers and examples. |
-| `references/learning-science.md` | When designing gates, explaining a constraint, or resolving a tension. Explains why each rule exists. |
+| [`references/intake.md`](references/intake.md) | Before Step 0. Contains the exact intake questions, diagnostic pattern, and placement rules. |
+| [`references/domain-branches.md`](references/domain-branches.md) | After Step 1. Contains branch-specific Quick Win, practice, gate, and artifact formats. |
+| [`references/artifact-templates.md`](references/artifact-templates.md) | Before writing any output file. Contains the learning-system file templates with headers and examples. |
+| [`references/learning-science.md`](references/learning-science.md) | When designing gates, explaining a constraint, or resolving a tension. Explains why each rule exists. |
 
 ## Where files live
 
@@ -48,7 +48,7 @@ Create the learning system in the current repository:
 
 - Default directory: `learning/<goal-slug>/` at the repository root (e.g., `learning/video-editing/`). Use an existing system's directory or a user-specified path if one is given.
 - Five file types: `ROADMAP.md`, `PROGRESS.md`, the active `STAGE-XXX.md`, `CHANGELOG.md`, and `GLOSSARY.md`.
-- Every file begins with a short HTML-comment header explaining what the file is for and how it may be changed (see templates).
+- Every file begins with a short HTML-comment header explaining what the file is for and how it may be changed (see [the file templates](references/artifact-templates.md)).
 - Only the roadmap is generated upfront. Stage files are generated one at a time, as each becomes active.
 - Create and populate these files yourself when file-writing tools are available. Do not make the learner manually create headings or guess where files belong. If you cannot write files, give the exact paths relative to the repository root and complete, copy-ready contents for each file, plus brief first-time instructions for creating the folder and files in their available editor or file manager; do not assume they use a terminal. After setup, tell them where the files are and which one to open next.
 
@@ -58,7 +58,7 @@ Run the steps in order. Steps 5 and 6 are maintenance flows triggered later. Kee
 
 ### Step 0 — Intake
 
-Ask for the following in one concise, scannable round using `references/intake.md`; if the user already supplied an answer, do not ask it again. Keep writing demands low: the learner may answer with selected options, short phrases, or fragments rather than paragraphs.
+Ask for the following in one concise, scannable round using [`references/intake.md`](references/intake.md); if the user already supplied an answer, do not ask it again. Keep writing demands low: the learner may answer with selected options, short phrases, or fragments rather than paragraphs.
 
 1. **Skill / goal** — ask what they want to learn or be able to do; a short phrase is enough, with context optional.
 2. **Evidence-based prior knowledge** — offer a few goal-relevant choices about their experience (for example, made something, practiced it, studied it, only encountered it, or not yet); include **Other** and **Not sure / none yet** where appropriate. Let them select more than one when experiences can overlap. Under every choice-based question, add a separate **Additional context (optional)** field so learners can explain any selection in the same reply. For this item, invite a brief example of what they made or did, what they can do without looking it up, or when they last tried it.
@@ -85,11 +85,11 @@ Choose one primary branch and, if the goal is genuinely mixed, note a secondary 
 
 Then do a **bounded research step only**: identify 2–3 learning methods appropriate to this branch and this specific domain, and state the rationale in 1–2 sentences each. Do **not** produce a literature review, an essay, or a research report. Record the methods and rationale briefly in `ROADMAP.md`.
 
-Read `references/domain-branches.md` for the branch's Quick Win, practice, gate, and artifact patterns before designing the roadmap.
+Read [`references/domain-branches.md`](references/domain-branches.md) for the branch's Quick Win, practice, gate, and artifact patterns before designing the roadmap.
 
 ### Step 2 — Generate ROADMAP.md fully upfront
 
-Read `references/artifact-templates.md` and write `ROADMAP.md` with **all stages from fundamentals to the goal**.
+Read [`references/artifact-templates.md`](references/artifact-templates.md) and write `ROADMAP.md` with **all stages from fundamentals to the goal**.
 
 - Typical length is 5–9 stages; use as many as the goal honestly needs. A stage is a mastery gate, not a calendar week.
 - **Never delete or omit earlier stages because prior knowledge was evidenced.** Keep every stage in the roadmap. Mark stages supported by concrete intake evidence with the exact label **"likely already mastered — confirm with diagnostic"** instead of removing them.
@@ -107,11 +107,11 @@ Read `references/artifact-templates.md` and write `ROADMAP.md` with **all stages
 
 ### Step 3 — Generate the active stage file `STAGE-001.md`
 
-Create only the active stage file now. Do not pre-generate later stage files. Use the stage template and keep this section order:
+Create only the active stage file now. Do not pre-generate later stage files. Use the [stage template](references/artifact-templates.md#stage-xxxmd). Keep the five instructional sections in this order, with a linked Resource index near the top of the file and a complete References list after the gate rubric:
 
 1. **Quick Win (5–15 minutes)** — produces a visible result. It **opens with a warm-up retrieval** of a previous stage (2–3 minutes, included in the time box). For `STAGE-001.md`, retrieve only from prerequisites the learner has shown they know or from a completed diagnostic. If there is no such material, say no prior knowledge is required, offer a tiny orientation/model first, and invite a low-stakes attempt; explicitly allow “not sure” without penalty. For every later stage, retrieve from one or more earlier stages. The Quick Win itself is a small production task whose output the learner can see or save.
 2. **Prerequisite retrieval check** — a short, production-style check of only the minimum knowledge needed for this stage. No multiple choice or true/false. Do not treat unfamiliarity as failure: if a required prerequisite has not yet been taught or evidenced, give a brief explanation and worked example before asking for a retry, or insert remediation only when the learner needs a prerequisite that belongs earlier in the path. Explicitly say when Stage 1 has no prerequisite and the learner can start from zero.
-3. **Guide (concepts + hybrid resources)** — explain the stage's core concepts in short, clearly headed chunks, using plain language and a small worked example or visual structure where useful. Keep essential material concise and mark optional deeper theory as such; avoid walls of text. Explain specialized or potentially unfamiliar terms in plain language at first use, and add them to `GLOSSARY.md` (see below). Include 2–3 **anchored current resources found via web search**. Each resource must be a specific page/video/lesson (not a bare homepage or search result), and each must carry the note **"verify this link is live and current"**. List the **search queries used** so the learner can re-run them later. If web search is unavailable in the current environment, state that explicitly, mark candidate links as unverified, and still include the search queries. Prefer free resources. If a paid resource is mentioned, label it **optional** and pair it with a free alternative.
+3. **Guide (concepts + hybrid resources)** — explain the stage's core concepts in short, clearly headed chunks, using plain language and a small worked example or visual structure where useful. Keep essential material concise and mark optional deeper theory as such; avoid walls of text. Explain specialized or potentially unfamiliar terms in plain language at first use, and add them to `GLOSSARY.md` (see below). Include 2–3 **anchored current resources found via web search**. Each resource must be a specific page/video/lesson (not a bare homepage or search result), carry the note **"verify this link is live and current"**, and appear as a direct clickable link in the Resource index and complete References list. Whenever the guide names or relies on a resource, link the natural title or phrase directly to that specific URL. List the **search queries used** so the learner can re-run them later. If web search is unavailable in the current environment, state that explicitly, mark candidate links as unverified, and still include the search queries. Prefer free resources. If a paid resource is mentioned, label it **optional** and pair it with a free alternative.
 4. **Practice assignments** — 2–4 production assignments that build toward the gate, including one that transfers to a new context. Interleave earlier skills or sub-skills where the domain allows. Include brief self-check criteria.
 5. **Gate rubric** — the production gate task plus the per-stage rubric described in Step 4.
 
@@ -123,7 +123,7 @@ If the stage is marked "likely already mastered — confirm with diagnostic", ad
 
 For all learner-facing teaching and feedback, in chat and in learning-system files, default to a concise, scannable format: short paragraphs, descriptive headings, numbered steps, tables, or simple diagrams when they improve clarity. Keep the necessary theory, but prioritize what the learner needs now and offer deeper detail as optional rather than burying the task in exposition.
 
-- Whenever you introduce or refer to an official heading, example, document, template, or other reference, identify its source and location. Name the document and section, or give its repository-relative path when applicable. Do not use a vague label and expect the learner to infer which source you mean.
+- Whenever you introduce or refer to an official heading, example, document, template, or other reference, identify its source and location, and make its natural title or phrase a clickable link to the specific page or file. Name the document and section, or give its repository-relative path when applicable; do not leave a bare URL, unlinked filename, or vague label for the learner to resolve.
 - Make each instruction understandable on its own. Include the context needed to understand what a reference means, and state plainly what the learner should look at and what they should do.
 - Use plain, specific wording. Explain unfamiliar terms when needed, and avoid unnecessary jargon or making a basic task sound more complicated than it is.
 - Speak conversationally and respectfully, like an experienced instructor guiding a learner.
@@ -184,11 +184,11 @@ Trigger this when the prerequisite retrieval check fails, or when the learner la
 | `CHANGELOG.md` | Append-only record of structural changes: initial creation, roadmap refreshes, remediation insertions, and confirmed re-scopes. | Append only. Each entry states what changed, why, and what was preserved. |
 | `GLOSSARY.md` | Alphabetized explanations of specialist or potentially unfamiliar terms used by this learning system, each with a plain-language definition and contextual usage sentence. | Create at setup and update as terms appear; keep entries alphabetized and do not duplicate terms. |
 
-**Every file begins with a short header explaining what the file is for** (HTML comment, as shown in `references/artifact-templates.md`).
+**Every file begins with a short header explaining what the file is for** (HTML comment, as shown in [`references/artifact-templates.md`](references/artifact-templates.md)).
 
 ## Hard learning-science constraints
 
-These are rules you must not violate. See `references/learning-science.md` for the evidence and rationale.
+These are rules you must not violate. See [`references/learning-science.md`](references/learning-science.md) for the evidence and rationale.
 
 1. **Production over recognition for every gate.** Every gate task requires the learner to explain, apply, build, teach, roleplay, perform, or produce an artifact evaluated against observable criteria. No multiple choice, true/false, matching, or other recognition quiz.
 2. **Spaced review.** Every later stage opens with a warm-up retrieval of material from a previous stage. Stage 1 retrieves only demonstrated prior knowledge; when none exists, orient the learner with a brief model and a low-stakes attempt instead of testing or penalizing unfamiliarity.

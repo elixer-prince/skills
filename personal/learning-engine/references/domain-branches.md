@@ -1,6 +1,6 @@
 # Domain branches
 
-Use this reference after Step 1. It tells you how the Quick Win, practice, gate task, and artifact format differ across the three branches. Pick one **primary** branch; note a secondary only if the goal genuinely straddles two.
+Use this reference after [Step 1](../SKILL.md#step-1--classify-the-skill-domain). It tells you how the Quick Win, practice, gate task, and artifact format differ across the three branches. Pick one **primary** branch; note a secondary only if the goal genuinely straddles two.
 
 ## How to classify
 
@@ -10,7 +10,7 @@ Use this reference after Step 1. It tells you how the Quick Win, practice, gate 
 | **Procedural-physical** | Executing an action or producing a performance artifact | piano, guitar, sport, dance, cooking, woodworking, drawing, public speaking delivery | A performed/recorded attempt, exported file, photo, training log, self-critique |
 | **Social-cognitive** | Interacting with other people under uncertainty; communication and judgment in context | negotiation, difficult conversations, management, teaching, interviewing, sales, mediation | A roleplay or real interaction, transcript, recording, reflection, partner feedback |
 
-Many goals are blended. A pianist who wants to improvise may be procedural-physical with a knowledge-heavy secondary (harmony). A negotiator may need knowledge-heavy preparation plus social-cognitive execution. Pick the branch that determines **what a gate must see**, and borrow patterns from the secondary where useful. State the branch and one-line reason in `ROADMAP.md`.
+Many goals are blended. A pianist who wants to improvise may be procedural-physical with a knowledge-heavy secondary (harmony). A negotiator may need knowledge-heavy preparation plus social-cognitive execution. Pick the branch that determines **what a gate must see**, and borrow patterns from the secondary where useful. State the branch and one-line reason in [`ROADMAP.md`](artifact-templates.md#roadmapmd).
 
 ## Quick comparison
 

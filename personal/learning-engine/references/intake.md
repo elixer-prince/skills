@@ -1,6 +1,6 @@
 # Intake, diagnostic, and placement
 
-Use this reference in Step 0. The goal is placement based on **evidence of what the learner has produced or can do**, never on self-rated confidence.
+Use this reference in [Step 0](../SKILL.md#step-0--intake). The goal is placement based on **evidence of what the learner has produced or can do**, never on self-rated confidence.
 
 ## How to run intake
 
@@ -9,7 +9,7 @@ Use this reference in Step 0. The goal is placement based on **evidence of what 
 - Adapt choices to the learner's goal instead of reusing a fixed menu that assumes a particular subject. Include options such as **None yet** or **Not sure** where appropriate. Accept brief replies, selected labels, and fragments; do not require polished paragraphs.
 - Keep the intake visually scannable and lightweight. Do not turn every question into a long form or require the learner to fill every context line.
 - If the learner's message already answers a question, do not ask it again; quote their evidence in your notes.
-- Ask for the optional items, but **do not block**: if the learner gives a bare request ("I want to learn video editing"), state your assumptions in `ROADMAP.md`, build the roadmap and active stage, and invite corrections. A usable system now beats an empty one.
+- Ask for the optional items, but **do not block**: if the learner gives a bare request ("I want to learn video editing"), state your assumptions in [`ROADMAP.md`](artifact-templates.md#roadmapmd), build the roadmap and active stage, and invite corrections. A usable system now beats an empty one.
 - Never invent evidence. With no evidence, no stage gets a "likely already mastered" mark.
 - Never ask for confidence, a self-rating, or a level label ("beginner / intermediate / advanced"). If the learner volunteers one, treat it as a hypothesis and ask what they have produced or can do without notes.
 - Treat observing, hearing about, or encountering a topic as exposure, not demonstrated knowledge. A learner saying a topic or term is unfamiliar is useful placement evidence: record it, do not infer mastery from context, and begin with the foundations they need.
@@ -64,12 +64,12 @@ Rules:
 
 - Mark a roadmap stage **"likely already mastered — confirm with diagnostic"** only when concrete evidence plausibly meets that stage's gate criteria. Mark only those stages — do not leap to later stages from one artifact.
 - **Always keep the stage in the roadmap.** Marking never deletes or omits a stage, and never changes its number.
-- Marking is a hypothesis. Confirmation requires a **production**: either the optional diagnostic evaluated against the stage's rubric, or the stage's own gate. When confirmed, append a placement confirmation entry to `PROGRESS.md` (date, stage, evidence, result) and update the status in `ROADMAP.md`. When a learner is placed quickly through a marked stage, they may attempt its gate after the Quick Win and prerequisite check; passing confirms mastery and unlocks the next stage.
+- Marking is a hypothesis. Confirmation requires a **production**: either the optional diagnostic evaluated against the stage's rubric, or the stage's own gate. When confirmed, append a placement confirmation entry to [`PROGRESS.md`](artifact-templates.md#progressmd) (date, stage, evidence, result) and update the status in [`ROADMAP.md`](artifact-templates.md#roadmapmd). When a learner is placed quickly through a marked stage, they may attempt its gate after the Quick Win and prerequisite check; passing confirms mastery and unlocks the next stage.
 - If evidence is partial (for example, can play two pieces by ear but cannot read sheet music), mark only the stages the evidence covers and leave the rest unmarked. Do not mark music-reading stages because the learner plays pieces.
-- Initial setup still creates `STAGE-001.md` unless the learner's diagnostic response has already been evaluated and confirmed Stage 1; in that case record the confirmation in `PROGRESS.md` and make the first unconfirmed stage active. Keep every roadmap entry.
+- Initial setup still creates [`STAGE-001.md`](artifact-templates.md#stage-xxxmd) unless the learner's diagnostic response has already been evaluated and confirmed Stage 1; in that case record the confirmation in [`PROGRESS.md`](artifact-templates.md#progressmd) and make the first unconfirmed stage active. Keep every roadmap entry.
 
 ## Recording the result
 
-In `ROADMAP.md`, include a short **Intake evidence & placement** section: the evidence quoted or summarized, what it supports, the marks applied, and assumptions for anything unanswered.
+In [`ROADMAP.md`](artifact-templates.md#roadmapmd), include a short **Intake evidence & placement** section: the evidence quoted or summarized, what it supports, the marks applied, and assumptions for anything unanswered.
 
-Append an initial entry to `PROGRESS.md` titled something like "Roadmap created; placement recorded" with the date and status. Later placement confirmations are separate appended entries.
+Append an initial entry to [`PROGRESS.md`](artifact-templates.md#progressmd) titled something like "Roadmap created; placement recorded" with the date and status. Later placement confirmations are separate appended entries.

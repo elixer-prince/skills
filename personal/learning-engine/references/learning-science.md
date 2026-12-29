@@ -1,6 +1,6 @@
 # Learning-science reference
 
-This is a concise reference for the rules in `SKILL.md` — not a literature review. It explains why each constraint exists so you can apply it sensibly in unfamiliar domains. The evidence is convergent across laboratory and classroom research, but effect sizes vary by domain, material, and learner; use these as design principles, not magic formulas.
+This is a concise reference for the rules in [`SKILL.md`](../SKILL.md) — not a literature review. It explains why each constraint exists so you can apply it sensibly in unfamiliar domains. The evidence is convergent across laboratory and classroom research, but effect sizes vary by domain, material, and learner; use these as design principles, not magic formulas.
 
 ## Constraint → evidence map
 
@@ -33,7 +33,7 @@ Distributed practice beats massed practice for retention, and the optimal gap gr
 
 Interleaving related categories or problem types requires learners to discriminate and select a strategy, which improves later performance compared with blocked practice (Rohrer & Taylor, 2007; Rohrer et al., 2015). It typically feels harder and produces more errors during practice. Early blocked practice can be justified for initial skill acquisition, especially when safety or form is at stake, but practice should not stay blocked forever.
 
-**In this skill:** practice assignments include at least one mixed or transfer task when the domain allows; domain-branches explains the branch-specific version.
+**In this skill:** practice assignments include at least one mixed or transfer task when the domain allows; [`domain-branches.md`](domain-branches.md) explains the branch-specific version.
 
 ### Deliberate practice and feedback
 
