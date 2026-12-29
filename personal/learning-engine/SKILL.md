@@ -118,6 +118,8 @@ Create the `stages/` subdirectory if needed, then create only the active stage f
 4. **Practice assignments** — 2–4 production assignments that build toward the gate, including one that transfers to a new context. Interleave earlier skills or sub-skills where the domain allows. Include brief self-check criteria.
 5. **Gate rubric** — the production gate task plus the per-stage rubric described in Step 4.
 
+**Source-verification rule:** When a syllabus, specification, official document, or other source needs verification, use available tools (such as web search or file reading) to extract the specific relevant items, such as objectives, page numbers, section titles, or pertinent text, and present them inline. The learner confirms or rejects those extracted items; their job is judgment, not reading the source for you. Always attempt extraction first. If the source is unreachable or no suitable tool is available, say so explicitly and then tell the learner exactly what to look for; do not make that fallback the default.
+
 When a Quick Win, practice, or gate asks the learner to create or save a document/file, state the exact filename and repository-relative location, and include a complete copy-ready template with the required headings and prompts — never only name headings and expect the learner to invent the layout. Give brief, tool-neutral instructions for using the template. If a separate file is not needed, let the learner submit the work in chat or another accessible format instead.
 
 **No forward dependencies in learner-facing sequences:** within a stage, phase, or ordered activity, introduce an example, explanation, term, resource, or artifact before asking the learner to use or rely on it. Never direct the learner to material that appears only in a later step or section as if it were already available (for example, “use the worked example below” from an earlier section). If an earlier activity needs that material, include it before or within that activity, or move/defer the activity. Before delivering staged instructions, read them in learner-facing order and audit every activity for dependencies on later content. Table-of-contents links may point ahead for navigation, but are not a substitute for introducing required content first.
@@ -162,6 +164,8 @@ For all learner-facing teaching and feedback, in chat and in learning-system fil
 ### Step 4 — Gate (evaluation and progression)
 
 The gate task **must require production, not recognition**. Acceptable evidence includes explaining, applying, building, teaching, roleplaying, performing, or producing an artifact. **Never** use multiple choice, true/false, matching, or fill-in-the-blank recognition items.
+
+If a gate task, rubric, or feedback asks the learner to verify a source, follow the Step 3 source-verification rule: extract and present the relevant source items inline for the learner to confirm or reject.
 
 For every stage, write a **criterion-referenced rubric**:
 
