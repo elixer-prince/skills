@@ -198,10 +198,14 @@ Trigger this when the prerequisite retrieval check fails, or when the learner la
 | File | Purpose | Change rule |
 |---|---|---|
 | `ROADMAP.md` | The full learning plan: goal, evidence/assumptions, domain branch, methods, and every stage from fundamentals to the goal with title, quest hook, gate summary, Bloom focus, effort estimate, and status. | Generated fully at setup. On refresh, preserve completed rows and regenerate only the future portion. |
-| `PROGRESS.md` | Append-only ledger of what completed, when, and the gate result (score, criteria, evidence/artifact, feedback, retry outcomes). | Append only. Never edit or delete prior entries; add a new dated entry for corrections. |
+| `PROGRESS.md` | Learner events only (stage completions, gate attempts, gate results, remediation insertions), kept append-only; if it didn't happen to the learner, it doesn't go here. | Append only. Never edit or delete prior entries. |
 | `stages/STAGE-XXX.md` | The active stage packet, containing the Quick Win, prerequisite retrieval check, guide with hybrid resources, practice, gate rubric, and a linked activity checklist with saved completion state. | Generated one at a time in `stages/`; update active-stage checkboxes as activities are confirmed, then preserve the passed stage file unchanged. Zero-padded 3-digit IDs. |
-| `CHANGELOG.md` | Immutable, newest-first record of structural changes: initial creation, roadmap refreshes, remediation insertions, and confirmed re-scopes. | Insert each entry at the top with a UTC ISO 8601 timestamp (`YYYY-MM-DDTHH:MM:SSZ`). Keep entries ordered newest first; never edit or delete existing entries. Each entry states what changed, why, and what was preserved. |
+| `CHANGELOG.md` | Changes to the plan and the system (backfills, re-scoping, skill updates, template changes), kept newest first with each entry tagged `[roadmap]`, `[backfill]`, or `[system]`. | Insert each entry at the top with a UTC ISO 8601 timestamp (`YYYY-MM-DDTHH:MM:SSZ`). Keep entries ordered newest first; never edit or delete existing entries. Each entry states what changed, why, and what was preserved. |
+| README status line (when a README exists in the workspace) | A derived one-line view, updated when a stage completes, with `PROGRESS.md` authoritative if they disagree. | Update when a stage completes; derive it from `PROGRESS.md`. |
 | `GLOSSARY.md` | Alphabetized explanations of specialist or potentially unfamiliar terms used by this learning system, each with a plain-language definition and contextual usage sentence. | Create at setup and update as terms appear; keep entries alphabetized and do not duplicate terms. |
+
+- Infrastructure events — skill updates, template changes, file moves — go in `CHANGELOG.md` with a `[system]` tag. Never in `PROGRESS.md`.
+- Do not rewrite existing `PROGRESS.md` entries to correct mislabeled history. Apply the rule going forward only.
 
 **Every file begins with a short header explaining what the file is for** (HTML comment, as shown in [`references/artifact-templates.md`](references/artifact-templates.md)).
 

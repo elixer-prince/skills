@@ -68,11 +68,12 @@ Status values: `Not started`, `Active`, `Passed`, `Likely already mastered — c
 
 ```markdown
 <!--
-PROGRESS.md — append-only ledger of this learning system.
-What it is for: what was completed, when, and the gate result (score, criteria,
-evidence/artifact, feedback, retries, placement confirmations).
-How it changes: APPEND ONLY. Never edit or delete an earlier entry; to correct
-something, append a new dated entry.
+PROGRESS.md — append-only record of learner events.
+What it is for: stage completions, gate attempts, gate results, and remediation
+insertions. If it didn't happen to the learner, it doesn't go here.
+How it changes: APPEND ONLY. Never edit or delete an earlier entry. Do not
+rewrite existing entries to correct mislabeled history; apply the rule going
+forward only.
 -->
 # Progress ledger: <Goal title>
 
@@ -80,17 +81,17 @@ Append-only. Newest entries go at the bottom. One row per event.
 
 | Date (UTC) | Stage | Event | Gate result | Score | Evidence / artifact | Feedback / notes |
 |---|---|---|---|---|---|---|
-| <YYYY-MM-DD> | — | Roadmap created; placement recorded | — | — | <link or summary> | <evidence and marks> |
+| <YYYY-MM-DD> | <stage> | <Stage completed / Gate attempt / Gate result / Remediation inserted> | <result or —> | <score or —> | <link or summary> | <learner evidence or notes> |
 ```
 
-Events to log: `Placement confirmation`, `Gate attempt — fail`, `Gate attempt — pass`, `Retry`, `Remediation inserted`, `Roadmap refreshed`, `Stage paused/resumed`.
+Events to log: `Stage completed`, `Gate attempt — fail`, `Gate attempt — pass`, `Gate result`, `Remediation inserted`.
 
 ### Example (populated PROGRESS section)
 
 ```markdown
 | Date (UTC) | Stage | Event | Gate result | Score | Evidence / artifact | Feedback / notes |
 |---|---|---|---|---|---|---|
-| 2026-01-10 | — | Roadmap created; placement recorded | — | — | [ROADMAP.md](ROADMAP.md) v1 | Evidence: two phone edits; Stage 1 marked likely already mastered. |
+| 2026-01-11 | [STAGE-001.md](stages/STAGE-001.md) | Stage completed | Pass | 8/10 (80%) | `first-cut.mp4` | Met the foundational criteria; proceed to [STAGE-002.md](stages/STAGE-002.md). |
 | 2026-01-12 | [STAGE-002.md](stages/STAGE-002.md) | Gate attempt — fail | Fail | 5/8 (63%) | `rough-cut-v1.mp4` | Met: story spine, clean audio. Missed: opening hook, pacing in middle; cut one redundant beat and re-submit. |
 | 2026-01-13 | [STAGE-002.md](stages/STAGE-002.md) | Retry — gate attempt — pass | Pass | 7/8 (88%) | `rough-cut-v2.mp4` | All criteria met; proceed to [STAGE-003.md](stages/STAGE-003.md). |
 ```
@@ -240,16 +241,16 @@ Run a 5-minute live roleplay with the coach playing a skeptical procurement mana
 
 ```markdown
 <!--
-CHANGELOG.md — immutable, newest-first log of structural changes to this learning system.
-What it is for: every creation, roadmap refresh, remediation insertion, or
-confirmed re-scope — with what changed, why, and what was preserved.
+CHANGELOG.md — newest-first log of changes to the plan and the system.
+What it is for: backfills, re-scoping, skill updates, template changes, and
+other plan or system changes, with what changed, why, and what was preserved.
 How it changes: add each new entry at the top with a UTC ISO 8601 timestamp
-(YYYY-MM-DDTHH:MM:SSZ), keeping entries ordered newest first. Never edit or
-delete existing entries, completed stage files, or past gate results.
+(YYYY-MM-DDTHH:MM:SSZ), keeping entries ordered newest first. Tag each entry
+[roadmap], [backfill], or [system]. Never edit or delete existing entries.
 -->
 # Changelog
 
-## <YYYY-MM-DDTHH:MM:SSZ> — <Initial setup | Refresh | Backfill | Re-scope>
+## <[roadmap] | [backfill] | [system]> <YYYY-MM-DDTHH:MM:SSZ> — <Change summary>
 - **What changed:** <files/sections touched>
 - **Why:** <reason>
 - **Preserved:** <completed stages, gate results, ledger entries left unchanged>
@@ -279,12 +280,12 @@ duplicate entries. Explain terms in context as well as listing them here.
 ### Example (populated CHANGELOG entry)
 
 ```markdown
-## 2026-02-18T12:00:00Z — Refresh roadmap
+## [roadmap] 2026-02-18T12:00:00Z — Refresh roadmap
 - **What changed:** Regenerated future stages 4–6 in [ROADMAP.md](ROADMAP.md) to add a performance-recording stage and regenerate the next stage file.
 - **Why:** Learner now wants to perform at an open mic; the original goal was solo practice only.
 - **Preserved:** Stages 1–3 rows, [STAGE-001.md](stages/STAGE-001.md)–[STAGE-003.md](stages/STAGE-003.md), and every gate result in [PROGRESS.md](PROGRESS.md), unchanged.
 
-## 2026-02-04T09:30:00Z — Backfill: missing fundamental
+## [backfill] 2026-02-04T09:30:00Z — Missing fundamental
 - **What changed:** Inserted [STAGE-002b.md](stages/STAGE-002b.md) (prerequisite retrieval practice for reading rhythms) and updated only the future portion of [ROADMAP.md](ROADMAP.md) to list it as active. [STAGE-003.md](stages/STAGE-003.md) is paused.
 - **Why:** The prerequisite retrieval check for STAGE-003 failed twice: eighth-note rests were read as crotchet rests.
 - **Preserved:** [STAGE-001.md](stages/STAGE-001.md), [STAGE-002.md](stages/STAGE-002.md), all prior [PROGRESS.md](PROGRESS.md) entries, and all earlier gate results, unchanged.
