@@ -4,6 +4,14 @@ Copy these structures when creating the learning-system files. Every file starts
 
 Replace `<...>` placeholders with real content. Never ship a template with placeholders still in it.
 
+## Activity submission directions
+
+Every learner-facing activity in a stage packet must say **what to submit**, **how and where to submit it**, and **what the coach will do with it**. For a response that does not need a saved artifact, use an explicit direction such as: “Reply in this chat with [specific work]. No separate file is required. I will [specific feedback/evaluation/recording action].” A generic “send,” “share,” “tell me,” or “submit” is not a channel instruction.
+
+If an activity requires a saved file, explicitly say the file is required, name its exact filename and repository-relative path, provide short tool-neutral save instructions, and put the complete copy-ready file template in the activity with every required heading and prompt. Tell the learner to save it at that path, then reply in this chat with confirmation and the path. State that you will open that file and what you will assess or update. Do not make a chat-only activity create a file unnecessarily.
+
+If an activity requires or accepts a non-text format, name the exact available channel and action (for example, attach the recording to this chat, or perform the roleplay in this chat while the coach plays the counterpart). State how the coach will access and review it, whether a separate file is required, and the fallback if the channel is unavailable. Use only a channel supported in the current environment; if an external link is used, require access for the coach and tell the learner to paste the link in this chat.
+
 ---
 
 ## ROADMAP.md
@@ -92,7 +100,7 @@ Events to log: `Stage completed`, `Gate attempt — fail`, `Gate attempt — pas
 | Date (UTC) | Stage | Event | Gate result | Score | Evidence / artifact | Feedback / notes |
 |---|---|---|---|---|---|---|
 | 2026-01-11 | [STAGE-001.md](stages/STAGE-001.md) | Stage completed | Pass | 8/10 (80%) | `first-cut.mp4` | Met the foundational criteria; proceed to [STAGE-002.md](stages/STAGE-002.md). |
-| 2026-01-12 | [STAGE-002.md](stages/STAGE-002.md) | Gate attempt — fail | Fail | 5/8 (63%) | `rough-cut-v1.mp4` | Met: story spine, clean audio. Missed: opening hook, pacing in middle; cut one redundant beat and re-submit. |
+| 2026-01-12 | [STAGE-002.md](stages/STAGE-002.md) | Gate attempt — fail | Fail | 5/8 (63%) | `rough-cut-v1.mp4` | Met: story spine, clean audio. Missed: opening hook, pacing in middle. Cut one redundant beat, then attach the revised clip to this chat (or paste a coach-accessible link here if attachments are unavailable); no separate critique file is required. I will review the revision against the missed criteria and log the retry. |
 | 2026-01-13 | [STAGE-002.md](stages/STAGE-002.md) | Retry — gate attempt — pass | Pass | 7/8 (88%) | `rough-cut-v2.mp4` | All criteria met; proceed to [STAGE-003.md](stages/STAGE-003.md). |
 ```
 
@@ -136,7 +144,7 @@ This is both navigation and the saved checklist for this stage. Every list entry
 - [ ] [Gate](#5-gate-rubric)
   - [ ] [Stage passed](#gate-result)
 
-**Submitting work:** Unless you explicitly pause to ask for help or an answer, your next message after an activity is treated as your attempt at that activity. I will respond to the work you were asked to produce, not answer a question or request that is part of it. For example, a question you were asked to write is your submitted work; if you are meant to ask me a question, the activity will say so. After feedback, I will tell you the specific next step.
+**Submitting work:** Follow the `How to submit` direction in each activity. Unless that activity names a different supported channel, reply in this chat; no separate file is required. A question requested by an activity is submitted work, not a request for an answer; if you are meant to ask the coach a question and receive an answer, the activity will say so. The coach will state what they will do with each submission and give the specific next step after feedback.
 
 ## 1. Quick Win (5–15 minutes)
 
@@ -144,20 +152,32 @@ This is both navigation and the saved checklist for this stage. Every list entry
 
 <2–3 recall/apply prompts from the previous stage; for STAGE-001, only from prerequisites the learner has evidenced or the completed diagnostic. If nothing has been taught or evidenced yet, say no prior knowledge is required, show a tiny model/orientation, and invite a low-stakes attempt where "not sure" is acceptable; do not score this as failure.>
 
+**Submit:** <The exact response to the prompts.>
+**How to submit:** Reply in this chat; no separate file is required.
+**What I will do:** <How the coach will use the response to give feedback or decide whether to move on.>
+
 ### Quick Win production
 
 <One small production task and what visible result to keep. For STAGE-001, make this a scaffolded first slice rather than a polished end-goal deliverable.>
 **Done when:** <observable result>
+**Submit:** <The exact work or evidence.>
+**How to submit:** <Default: reply in this chat with the work; no separate file is required. If a file is required, explicitly say so, state its exact path and action, and include the complete copy-ready template. If another channel is needed, state that channel and exact action here.>
+**What I will do:** <How the coach will review the work and give feedback.>
 
 ## 2. Prerequisite retrieval check
 
 <3–5 short production questions from prerequisites that are necessary for this stage, no multiple choice or true/false. For STAGE-001 with no known prerequisites, explicitly say "No prior knowledge is required" and use this space for a brief orientation plus a worked example, not a pass/fail test.>
 **If this is hard:** <give the plain-language explanation and worked example here, before asking for one retry; do not point to the later Guide>. If a genuinely missing earlier prerequisite still blocks progress, tell the coach — a remediation stage will be inserted without changing your history (recorded in [CHANGELOG.md](CHANGELOG.md)).
+**Submit:** <The exact response or retry.>
+**How to submit:** Reply in this chat; no separate file is required.
+**What I will do:** <How the coach will identify prerequisite gaps, explain/reteach, or confirm readiness.>
 
 ## 3. Guide
 
 ### Concepts
 <Concise, usable explanation of the stage's core concepts in short headed chunks, with one worked example or model. Use plain language, simple diagrams/tables when useful, explain unfamiliar terms on first use, and clearly label optional deeper theory. Avoid dense walls of text.>
+
+**Guide review:** Reply `Guide reviewed` in this chat when you have read this section; no separate file is required. I will record the confirmation and answer any question you include before you continue.
 
 When a concept or instruction relies on a resource, link its natural title or phrase directly to the specific page. Do not leave a named resource as plain text or make the learner scroll to the References list to open it. Every resource linked in the guide must also appear in the complete References list.
 
@@ -172,25 +192,23 @@ For `STAGE-001`, start with one small, scaffolded component and keep the gate fo
 
 ### Practice 1
 
-<Assignment — production task, with self-check. If it requires a saved file, specify its exact name and repository-relative path, then include a complete copy-ready template; otherwise allow a chat response or another accessible format.>
+<Assignment — production task, with self-check. State the exact work to submit, how and where to submit it, and what the coach will do with it. Default to a reply in this chat and explicitly say no separate file is required. If a file is required, give its exact filename and repository-relative path, save instructions, and the complete copy-ready template with all required headings/prompts. If another channel is required or accepted, name the supported channel, exact action, access method, fallback, and review action.>
 
 ### Practice 2
 
-<Assignment — builds toward the gate. Make the requested output and submission format explicit.>
+<Assignment — builds toward the gate. State the exact work to submit, how and where to submit it, and what the coach will do with it. Use the same explicit chat/file/alternate-channel rules as Practice 1.>
 
 ### Practice 3
 
-<Interleaved/transfer assignment — mixes an earlier skill or new context.>
+<Interleaved/transfer assignment — mixes an earlier skill or new context. State the exact work to submit, how and where to submit it, and what the coach will do with it. Use the same explicit chat/file/alternate-channel rules as Practice 1.>
 
-Include one matching checkbox link in the Table of contents & progress for every assignment heading actually included; remove unused sample headings or add matching links and headings when there are 2 or 4 assignments. Put any assignment-specific self-check under that assignment's heading.
-
-**Self-check:** <2–3 observable questions the learner can ask about their own work.>
+Include one matching checkbox link in the Table of contents & progress for every assignment heading actually included; remove unused sample headings or add matching links and headings when there are 2 or 4 assignments. Put any assignment-specific self-check under that assignment's heading. Tell the learner to use each self-check before submitting; they do not need to submit separate self-check answers or create a file for them. The coach uses the self-check criteria when reviewing the submitted assignment.
 
 ## 5. Gate rubric
 
 ### Gate task (production required)
 
-<One production task requiring explain/apply/build/teach/roleplay/perform/produce. State exactly what artifact to submit and the conditions. If it is a saved file, give its exact name and repository-relative path and a complete copy-ready template; otherwise allow a chat response or another accessible format. No multiple choice or true/false.>
+<One production task requiring explain/apply/build/teach/roleplay/perform/produce. State exactly what to submit and the conditions, how and where to submit it, and what the coach will evaluate/update. Default to a reply in this chat and explicitly say no separate file is required. If a file is required, explicitly say it is required, give its exact filename and repository-relative path, save instructions, and a complete copy-ready template with all required headings/prompts. If another channel is required or accepted, name the supported channel and exact action, explain how the coach can access/review it, and give the fallback. No multiple choice or true/false.>
 
 ### Rubric (criterion-referenced)
 
@@ -222,7 +240,7 @@ Score each criterion 0–2: **0 = not shown, 1 = partly shown, 2 = clearly met.*
 ## 5. Gate rubric
 
 ### Gate task (production required)
-Run a 5-minute live roleplay with the coach playing a skeptical procurement manager asking for a 15% discount. Record or transcribe the exchange. Then submit a 5-line self-critique naming one thing you would change.
+Run the 5-minute roleplay in this chat: I will play a skeptical procurement manager asking for a 15% discount, and you will respond in character here. No separate file is required. After the roleplay, reply in this chat with these five lines: `Worked: ...`, `Evidence: ...`, `Missed: ...`, `I would change: ...`, `Next practice: ...`. I will evaluate the roleplay and critique against the rubric below, give targeted feedback, and record the gate result in `PROGRESS.md`.
 
 | # | Observable criterion (what the learner must show or produce) | Bloom level | Evidence that earns 2 |
 |---|---|---|---|

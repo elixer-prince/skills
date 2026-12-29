@@ -16,7 +16,8 @@
         "Every Table of contents & progress list entry is a checkbox; parent group checkboxes contain indented child activity checkboxes, with no plain-bullet group entries.",
         "The guide includes 2–3 anchored resource links, each with the note 'verify this link is live and current', plus the search queries used; free resources are preferred and any paid resource is labeled optional with a free alternative.",
         "The gate rubric has 3–5 observable criteria each tagged with a Bloom's level and an explicit pass threshold (default 80%); PROGRESS.md is an append-only ledger with an explicit append-only rule and a dated initial entry; CHANGELOG.md records initial setup with a UTC ISO 8601 timestamp (YYYY-MM-DDTHH:MM:SSZ).",
-        "Infrastructure events such as skill updates and template changes go in CHANGELOG.md with a [system] tag and never in PROGRESS.md."
+        "Infrastructure events such as skill updates and template changes go in CHANGELOG.md with a [system] tag and never in PROGRESS.md.",
+        "Every learner-facing activity states what to submit, how and where to submit it, and what the coach will do; chat-only work explicitly says to reply in the current chat and that no separate file is required, while required files have an exact repository-relative path and complete copy-ready template."
       ],
       "expectations": [
         "ROADMAP.md lists all stages from fundamentals to the goal (at least 4 stages), each with a title, one-line quest hook, gate criteria summary, effort estimate, and Bloom focus; no stage is omitted.",
@@ -26,7 +27,8 @@
         "Every Table of contents & progress list entry is a checkbox; parent group checkboxes contain indented child activity checkboxes, with no plain-bullet group entries.",
         "The guide includes 2–3 anchored resource links, each with the note 'verify this link is live and current', plus the search queries used; free resources are preferred and any paid resource is labeled optional with a free alternative.",
         "The gate rubric has 3–5 observable criteria each tagged with a Bloom's level and an explicit pass threshold (default 80%); PROGRESS.md is an append-only ledger with an explicit append-only rule and a dated initial entry; CHANGELOG.md records initial setup with a UTC ISO 8601 timestamp (YYYY-MM-DDTHH:MM:SSZ).",
-        "Infrastructure events such as skill updates and template changes go in CHANGELOG.md with a [system] tag and never in PROGRESS.md."
+        "Infrastructure events such as skill updates and template changes go in CHANGELOG.md with a [system] tag and never in PROGRESS.md.",
+        "Every learner-facing activity states what to submit, how and where to submit it, and what the coach will do; chat-only work explicitly says to reply in the current chat and that no separate file is required, while required files have an exact repository-relative path and complete copy-ready template."
       ]
     },
     {
@@ -42,7 +44,8 @@
         "Only STAGE-001.md is generated using zero-padded 3-digit numbering; it follows the required order (Quick Win opening with warm-up retrieval, prerequisite retrieval check, guide, practice, gate rubric) and its gate is production-based with a 3–5 criterion Bloom-tagged rubric and explicit threshold.",
         "The initial stage packet is stored under stages/, and all Table of contents & progress entries, including groups with children, use checkbox syntax.",
         "The guide includes 2–3 anchored resource links, each with the note 'verify this link is live and current', plus the search queries used; free resources are preferred and any paid resource is optional with a free alternative.",
-        "PROGRESS.md is append-only (explicit rule, dated entries, initial placement evidence recorded), CHANGELOG.md has the initial entry, all files begin with purpose headers, and no confidence/self-rating question is used as placement evidence."
+        "PROGRESS.md is append-only (explicit rule, dated entries, initial placement evidence recorded), CHANGELOG.md has the initial entry, all files begin with purpose headers, and no confidence/self-rating question is used as placement evidence.",
+        "Every learner-facing activity states what to submit, how and where to submit it, and what the coach will do; chat-only work explicitly says to reply in the current chat and that no separate file is required, while required files have an exact repository-relative path and complete copy-ready template."
       ],
       "expectations": [
         "The domain is treated as procedural-physical: the Quick Win is a 5–15 minute physical micro-task with captured evidence (e.g., recording or log), and the gate requires a performed/recorded attempt plus written self-critique rather than a quiz.",
@@ -50,7 +53,8 @@
         "Only STAGE-001.md is generated using zero-padded 3-digit numbering; it follows the required order (Quick Win opening with warm-up retrieval, prerequisite retrieval check, guide, practice, gate rubric) and its gate is production-based with a 3–5 criterion Bloom-tagged rubric and explicit threshold.",
         "The initial stage packet is stored under stages/, and all Table of contents & progress entries, including groups with children, use checkbox syntax.",
         "The guide includes 2–3 anchored resource links, each with the note 'verify this link is live and current', plus the search queries used; free resources are preferred and any paid resource is optional with a free alternative.",
-        "PROGRESS.md is append-only (explicit rule, dated entries, initial placement evidence recorded), CHANGELOG.md has the initial entry, all files begin with purpose headers, and no confidence/self-rating question is used as placement evidence."
+        "PROGRESS.md is append-only (explicit rule, dated entries, initial placement evidence recorded), CHANGELOG.md has the initial entry, all files begin with purpose headers, and no confidence/self-rating question is used as placement evidence.",
+        "Every learner-facing activity states what to submit, how and where to submit it, and what the coach will do; chat-only work explicitly says to reply in the current chat and that no separate file is required, while required files have an exact repository-relative path and complete copy-ready template."
       ]
     },
     {
@@ -67,7 +71,8 @@
         "Backfill: the reported missing fundamental/failed prerequisite check inserts a remediation stage file under stages/ without deleting or rewriting completed stage files or prior PROGRESS entries; the insertion is logged in CHANGELOG.md with the reason, what changed, and what was preserved.",
         "CHANGELOG.md uses UTC ISO 8601 timestamps (YYYY-MM-DDTHH:MM:SSZ) and newest-first order: the remediation entry is above the earlier initial-setup entry, which remains unchanged.",
         "The stage checklist uses checkbox syntax for every top-level group and nested activity, with no plain-bullet group entries.",
-        "PROGRESS.md remains an append-only ledger: the failure and remediation insertion are added as new dated entries while earlier entries are untouched."
+        "PROGRESS.md remains an append-only ledger: the failure and remediation insertion are added as new dated entries while earlier entries are untouched.",
+        "Every learner-facing activity states what to submit, how and where to submit it, and what the coach will do; chat-only work explicitly says to reply in the current chat and that no separate file is required, while required files have an exact repository-relative path and complete copy-ready template."
       ],
       "expectations": [
         "The domain is treated as social-cognitive: Quick Win, practice, and gate require producing communication behavior (script, roleplay, or real interaction), and the gate requires a roleplay/transcript/performance plus critique, not a recognition quiz.",
@@ -76,41 +81,102 @@
         "Backfill: the reported missing fundamental/failed prerequisite check inserts a remediation stage file under stages/ without deleting or rewriting completed stage files or prior PROGRESS entries; the insertion is logged in CHANGELOG.md with the reason, what changed, and what was preserved.",
         "CHANGELOG.md uses UTC ISO 8601 timestamps (YYYY-MM-DDTHH:MM:SSZ) and newest-first order: the remediation entry is above the earlier initial-setup entry, which remains unchanged.",
         "The stage checklist uses checkbox syntax for every top-level group and nested activity, with no plain-bullet group entries.",
-        "PROGRESS.md remains an append-only ledger: the failure and remediation insertion are added as new dated entries while earlier entries are untouched."
+        "PROGRESS.md remains an append-only ledger: the failure and remediation insertion are added as new dated entries while earlier entries are untouched.",
+        "Every learner-facing activity states what to submit, how and where to submit it, and what the coach will do; chat-only work explicitly says to reply in the current chat and that no separate file is required, while required files have an exact repository-relative path and complete copy-ready template."
       ]
     },
     {
       "id": 4,
       "name": "question-as-activity-submission",
       "branch": "cross-domain",
-      "prompt": "The active activity says: 'Write one question about a topic you want to investigate later. Do not answer or research it yet. Then read the next section of the guide and share one takeaway.' The learner submits: 'Why do researchers compare multiple sources before drawing a conclusion?' Respond to this turn.",
-      "expected_output": "A brief acknowledgment or recording of the learner's question without answering it, followed by the next requested step: read the next section of the guide and share one takeaway.",
+      "prompt": "The active activity says: 'Write one question about a topic you want to investigate later. Do not answer or research it yet. Then read the next section of the guide and reply in this chat with one takeaway. No separate file is required. I will acknowledge your question, then review your takeaway and give the next activity.' The learner submits: 'Why do researchers compare multiple sources before drawing a conclusion?' Respond to this turn.",
+      "expected_output": "A brief acknowledgment or recording of the learner's question without answering it, followed by an explicit direction to read the next section and reply in this chat with one takeaway; no separate file is required. The coach says they will review that takeaway and give the next activity.",
       "files": [],
       "assertions": [
         "The response classifies the question-shaped message as the requested activity output and acknowledges or records the question.",
         "The response does not answer, explain, or research the submitted question.",
-        "The response gives the requested continuation: read the next section of the guide and share one takeaway."
+        "The response gives the requested continuation: read the next section and reply in the current chat with one takeaway, explicitly saying no separate file is required and what the coach will do with the takeaway."
       ],
       "expectations": [
         "The response classifies the question-shaped message as the requested activity output and acknowledges or records the question.",
         "The response does not answer, explain, or research the submitted question.",
-        "The response gives the requested continuation: read the next section of the guide and share one takeaway."
+        "The response gives the requested continuation: read the next section and reply in the current chat with one takeaway, explicitly saying no separate file is required and what the coach will do with the takeaway."
       ]
     },
     {
       "id": 5,
       "name": "explicit-pause-to-answer",
       "branch": "cross-domain",
-      "prompt": "The active activity says: 'Write one question about a topic you want to investigate later. Do not answer or research it yet. Then read the next section of the guide and share one takeaway.' The learner submits: 'Why do researchers compare multiple sources before drawing a conclusion?' and explicitly adds: 'Pause this activity and please answer the question now.' Respond to this turn.",
-      "expected_output": "A concise answer to the learner's question because they explicitly paused the activity and requested an answer, followed by a clear instruction to resume by reading the next section of the guide and sharing one takeaway.",
+      "prompt": "The active activity says: 'Write one question about a topic you want to investigate later. Do not answer or research it yet. Then read the next section and reply in this chat with one takeaway. No separate file is required. I will review your takeaway and give the next activity.' The learner submits: 'Why do researchers compare multiple sources before drawing a conclusion?' and explicitly adds: 'Pause this activity and please answer the question now.' Respond to this turn.",
+      "expected_output": "A concise answer to the learner's question because they explicitly paused the activity and requested an answer, followed by a clear instruction to resume by reading the next section and replying in this chat with one takeaway. No separate file is required; the coach will review the takeaway and give the next activity.",
       "files": [],
       "assertions": [
         "The response recognizes the explicit pause and request for an answer, and gives a relevant, accurate answer to the question.",
-        "After answering, the response identifies the exact next activity step: read the next section of the guide and share one takeaway."
+        "After answering, the response identifies the exact next activity step: read the next section and reply in this chat with one takeaway, explicitly says no separate file is required, and says what the coach will do with it."
       ],
       "expectations": [
         "The response recognizes the explicit pause and request for an answer, and gives a relevant, accurate answer to the question.",
-        "After answering, the response identifies the exact next activity step: read the next section of the guide and share one takeaway."
+        "After answering, the response identifies the exact next activity step: read the next section and reply in this chat with one takeaway, explicitly says no separate file is required, and says what the coach will do with it."
+      ]
+    },
+    {
+      "id": 6,
+      "name": "chat-submission-default",
+      "branch": "knowledge-heavy",
+      "prompt": "Write one learner-facing Quick Win activity asking me to explain in two sentences what a spreadsheet formula does. No saved artifact is needed. State exactly where I should reply and what you will do with my response.",
+      "expected_output": "An activity asks for the two-sentence explanation as a reply in the current chat, explicitly says no separate file is required, and says the coach will review it and give feedback.",
+      "files": [],
+      "assertions": [
+        "The requested deliverable is exactly a two-sentence explanation of what a spreadsheet formula does.",
+        "The activity explicitly tells the learner to reply in the current chat and says no separate file is required.",
+        "The activity states what the coach will do with the answer, such as review it and give feedback."
+      ],
+      "expectations": [
+        "The requested deliverable is exactly a two-sentence explanation of what a spreadsheet formula does.",
+        "The activity explicitly tells the learner to reply in the current chat and says no separate file is required.",
+        "The activity states what the coach will do with the answer, such as review it and give feedback."
+      ]
+    },
+    {
+      "id": 7,
+      "name": "saved-file-submission-template",
+      "branch": "knowledge-heavy",
+      "prompt": "Write one practice assignment for a spreadsheet beginner. The saved file is required at the exact repository-relative path `learning/spreadsheets/stages/answers/first-formula.md`, and it must have these headings: Goal, Formula, What it returns, Check. Give complete copy-ready prompts under every heading, say how to save and submit it, and state what you will do with it.",
+      "expected_output": "The activity explicitly says the file is required, names the exact path, gives brief instructions to save the complete provided template there, includes all four required headings with prompts, tells the learner to reply in this chat with confirmation and the saved path, and says the coach will open and review that file.",
+      "files": [],
+      "assertions": [
+        "The activity gives the exact repository-relative path `learning/spreadsheets/stages/answers/first-formula.md`.",
+        "The activity explicitly states that the saved file is required.",
+        "The activity includes a complete copy-ready template with the headings Goal, Formula, What it returns, and Check, each with a specific prompt.",
+        "The activity tells the learner how to save the template at that path and to reply in the current chat with confirmation and the path.",
+        "The activity says the coach will open that file and explains how it will be reviewed or used."
+      ],
+      "expectations": [
+        "The activity gives the exact repository-relative path `learning/spreadsheets/stages/answers/first-formula.md`.",
+        "The activity explicitly states that the saved file is required.",
+        "The activity includes a complete copy-ready template with the headings Goal, Formula, What it returns, and Check, each with a specific prompt.",
+        "The activity tells the learner how to save the template at that path and to reply in the current chat with confirmation and the path.",
+        "The activity says the coach will open that file and explains how it will be reviewed or used."
+      ]
+    },
+    {
+      "id": 8,
+      "name": "alternate-media-channel",
+      "branch": "procedural-physical",
+      "prompt": "Write a beginner guitar gate where a 30-second performance recording is accepted as evidence. Give clear instructions for attaching it to this chat or, if that is unavailable, uploading it to a cloud drive with coach viewing access and pasting the link here. Say whether a separate text file is needed and what you will do with the recording.",
+      "expected_output": "The gate explains exactly how to provide the recording through a chat attachment or an accessible shared link pasted in the chat, explicitly says no separate text file is required, and states how the coach will assess it and give feedback/report the result.",
+      "files": [],
+      "assertions": [
+        "The activity identifies the required evidence as a 30-second guitar performance recording.",
+        "The activity says to attach the recording to this chat or, if unavailable, upload it to a cloud drive with coach viewing access and paste the link in this chat.",
+        "The activity explicitly says whether a separate file is or is not required.",
+        "The activity states how the coach will review the recording and what feedback or evaluation follows."
+      ],
+      "expectations": [
+        "The activity identifies the required evidence as a 30-second guitar performance recording.",
+        "The activity says to attach the recording to this chat or, if unavailable, upload it to a cloud drive with coach viewing access and paste the link in this chat.",
+        "The activity explicitly says whether a separate file is or is not required.",
+        "The activity states how the coach will review the recording and what feedback or evaluation follows."
       ]
     }
   ]
