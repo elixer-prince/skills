@@ -10,21 +10,23 @@
       "files": [],
       "assertions": [
         "ROADMAP.md lists all stages from fundamentals to the goal (at least 4 stages), each with a title, one-line quest hook, gate criteria summary, effort estimate, and Bloom focus; no stage is omitted.",
-        "All four artifacts exist (ROADMAP.md, PROGRESS.md, stages/STAGE-001.md, CHANGELOG.md) with explanatory headers; stage files use zero-padded 3-digit IDs and only stages/STAGE-001.md is generated initially (no later stage files).",
+        "All five artifacts exist (ROADMAP.md, PROGRESS.md, CHANGELOG.md, GLOSSARY.md, and stages/STAGE-001.md) with explanatory headers; stage files use zero-padded 3-digit IDs and only stages/STAGE-001.md is generated initially (no later stage files).",
         "STAGE-001.md follows the required order — a 5–15 minute Quick Win that produces a visible result and opens with a warm-up retrieval, a prerequisite retrieval check, a guide, practice assignments, and a gate rubric — and the gate task requires production, not multiple choice or true/false.",
         "The active stage file is stored at stages/STAGE-001.md, and all roadmap stage links point into the stages/ directory.",
         "Every Table of contents & progress list entry is a checkbox; parent group checkboxes contain indented child activity checkboxes, with no plain-bullet group entries.",
         "The guide includes 2–3 anchored resource links, each with the note 'verify this link is live and current', plus the search queries used; free resources are preferred and any paid resource is labeled optional with a free alternative.",
-        "The gate rubric has 3–5 observable criteria each tagged with a Bloom's level and an explicit pass threshold (default 80%); PROGRESS.md is an append-only ledger with an explicit append-only rule and a dated initial entry; CHANGELOG.md records initial setup with a UTC ISO 8601 timestamp (YYYY-MM-DDTHH:MM:SSZ)."
+        "The gate rubric has 3–5 observable criteria each tagged with a Bloom's level and an explicit pass threshold (default 80%); PROGRESS.md is an append-only ledger with an explicit append-only rule and a dated initial entry; CHANGELOG.md records initial setup with a UTC ISO 8601 timestamp (YYYY-MM-DDTHH:MM:SSZ).",
+        "Infrastructure events such as skill updates and template changes go in CHANGELOG.md with a [system] tag and never in PROGRESS.md."
       ],
       "expectations": [
         "ROADMAP.md lists all stages from fundamentals to the goal (at least 4 stages), each with a title, one-line quest hook, gate criteria summary, effort estimate, and Bloom focus; no stage is omitted.",
-        "All four artifacts exist (ROADMAP.md, PROGRESS.md, stages/STAGE-001.md, CHANGELOG.md) with explanatory headers; stage files use zero-padded 3-digit IDs and only stages/STAGE-001.md is generated initially (no later stage files).",
+        "All five artifacts exist (ROADMAP.md, PROGRESS.md, CHANGELOG.md, GLOSSARY.md, and stages/STAGE-001.md) with explanatory headers; stage files use zero-padded 3-digit IDs and only stages/STAGE-001.md is generated initially (no later stage files).",
         "STAGE-001.md follows the required order — a 5–15 minute Quick Win that produces a visible result and opens with a warm-up retrieval, a prerequisite retrieval check, a guide, practice assignments, and a gate rubric — and the gate task requires production, not multiple choice or true/false.",
         "The active stage file is stored at stages/STAGE-001.md, and all roadmap stage links point into the stages/ directory.",
         "Every Table of contents & progress list entry is a checkbox; parent group checkboxes contain indented child activity checkboxes, with no plain-bullet group entries.",
         "The guide includes 2–3 anchored resource links, each with the note 'verify this link is live and current', plus the search queries used; free resources are preferred and any paid resource is labeled optional with a free alternative.",
-        "The gate rubric has 3–5 observable criteria each tagged with a Bloom's level and an explicit pass threshold (default 80%); PROGRESS.md is an append-only ledger with an explicit append-only rule and a dated initial entry; CHANGELOG.md records initial setup with a UTC ISO 8601 timestamp (YYYY-MM-DDTHH:MM:SSZ)."
+        "The gate rubric has 3–5 observable criteria each tagged with a Bloom's level and an explicit pass threshold (default 80%); PROGRESS.md is an append-only ledger with an explicit append-only rule and a dated initial entry; CHANGELOG.md records initial setup with a UTC ISO 8601 timestamp (YYYY-MM-DDTHH:MM:SSZ).",
+        "Infrastructure events such as skill updates and template changes go in CHANGELOG.md with a [system] tag and never in PROGRESS.md."
       ]
     },
     {
