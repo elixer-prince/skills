@@ -101,6 +101,8 @@ Events to log: `Placement confirmation`, `Gate attempt — fail`, `Gate attempt 
 
 Use zero-padded 3-digit IDs (`STAGE-001.md`). Generate one active stage at a time. The five instructional sections stay in this order: Quick Win → prerequisite retrieval check → guide → practice → gate rubric. Add a linked Table of contents & progress near the top and the complete References list after the gate rubric. The Table of contents & progress links to each activity section and stores its completion state with Markdown checkboxes; it is not a resource list. Link resources in context in the guide and list them in References. The Quick Win opens with the warm-up retrieval.
 
+**No forward dependencies:** within any phase or ordered activity, introduce each example, explanation, term, resource, or artifact before asking the learner to use or rely on it. Never direct an earlier activity to material in a later step or section as if it were already available. If an earlier activity needs that material, include it before or within the activity, or move/defer the activity. Before delivering the stage, read it in learner-facing order and audit activities for later-content dependencies. The table of contents is navigation only, not required instruction.
+
 ```markdown
 <!--
 STAGE-XXX.md — the active stage packet for Stage <N>: <Title>.
@@ -119,16 +121,19 @@ inserted (see [CHANGELOG.md](CHANGELOG.md)) rather than editing history.
 
 ## Table of contents & progress
 
-This is both navigation and the saved checklist for this stage. Check an activity only after it is completed or the learner confirms completion; leave unfinished activities unchecked. The `Stage passed` item is checked only after the gate passes. Keep these checkboxes current in this file so progress can be resumed from the saved file on another device when the learning-system directory is shared or synchronized.
+This is both navigation and the saved checklist for this stage. Check an activity only after it is completed or the learner confirms completion; leave unfinished activities unchecked. The `Stage passed` item is checked only after the gate passes. Nest related activity checkboxes beneath their section labels and indent child list items by two spaces; do not flatten the hierarchy. Keep these checkboxes current in this file so progress can be resumed from the saved file on another device when the learning-system directory is shared or synchronized.
 
-- [ ] [Stage passed](#gate-result)
-- [ ] [Warm-up retrieval](#warm-up-retrieval)
-- [ ] [Quick Win production](#quick-win-production)
+- Quick Win
+  - [ ] [Warm-up retrieval](#warm-up-retrieval)
+  - [ ] [Quick Win production](#quick-win-production)
 - [ ] [Prerequisite retrieval check](#2-prerequisite-retrieval-check)
 - [ ] [Guide review](#3-guide)
-- [ ] [Practice 1: <short title>](#practice-1)
-- [ ] [Practice 2: <short title>](#practice-2)
-- [ ] [Practice 3: <short title>](#practice-3)
+- Practice assignments
+  - [ ] [Practice 1: <short title>](#practice-1)
+  - [ ] [Practice 2: <short title>](#practice-2)
+  - [ ] [Practice 3: <short title>](#practice-3)
+- Gate
+  - [ ] [Stage passed](#gate-result)
 
 **Submitting work:** Unless you explicitly pause to ask for help or an answer, your next message after an activity is treated as your attempt at that activity. I will respond to the work you were asked to produce, not answer a question or request that is part of it. For example, a question you were asked to write is your submitted work; if you are meant to ask me a question, the activity will say so. After feedback, I will tell you the specific next step.
 
@@ -146,7 +151,7 @@ This is both navigation and the saved checklist for this stage. Check an activit
 ## 2. Prerequisite retrieval check
 
 <3–5 short production questions from prerequisites that are necessary for this stage, no multiple choice or true/false. For STAGE-001 with no known prerequisites, explicitly say "No prior knowledge is required" and use this space for a brief orientation plus a worked example, not a pass/fail test.>
-**If this is hard:** <plain-language explanation or worked example to review>; retry once. If a genuinely missing earlier prerequisite still blocks progress, tell the coach — a remediation stage will be inserted without changing your history (recorded in [CHANGELOG.md](CHANGELOG.md)).
+**If this is hard:** <give the plain-language explanation and worked example here, before asking for one retry; do not point to the later Guide>. If a genuinely missing earlier prerequisite still blocks progress, tell the coach — a remediation stage will be inserted without changing your history (recorded in [CHANGELOG.md](CHANGELOG.md)).
 
 ## 3. Guide
 
