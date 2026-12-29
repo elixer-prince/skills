@@ -123,6 +123,8 @@ inserted (see [CHANGELOG.md](CHANGELOG.md)) rather than editing history.
 - [<Resource title>](<specific URL>) — <short purpose or relevant section>
 - [<Free alternative title>](<specific URL>) — <include when a paid resource is listed>
 
+**Submitting work:** Unless you explicitly pause to ask for help or an answer, your next message after an activity is treated as your attempt at that activity. I will respond to the work you were asked to produce, not answer a question or request that is part of it. For example, a question you were asked to write is your submitted work; if you are meant to ask me a question, the activity will say so. After feedback, I will tell you the specific next step.
+
 ## 1. Quick Win (5–15 minutes)
 
 **Warm-up retrieval (2–3 minutes, spaced review):** <2–3 recall/apply prompts from the previous stage; for STAGE-001, only from prerequisites the learner has evidenced or the completed diagnostic. If nothing has been taught or evidenced yet, say no prior knowledge is required, show a tiny model/orientation, and invite a low-stakes attempt where "not sure" is acceptable; do not score this as failure.>
