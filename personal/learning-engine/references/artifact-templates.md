@@ -12,6 +12,10 @@ If an activity requires a saved file, explicitly say the file is required, name 
 
 If an activity requires or accepts a non-text format, name the exact available channel and action (for example, attach the recording to this chat, or perform the roleplay in this chat while the coach plays the counterpart). State how the coach will access and review it, whether a separate file is required, and the fallback if the channel is unavailable. Use only a channel supported in the current environment; if an external link is used, require access for the coach and tell the learner to paste the link in this chat.
 
+## Learner-facing tables
+
+Before delivering a learning artifact or response, audit every table the learner will see. Add brief prose immediately before each table that explains why it appears and what the learner should do with it; explain row and column meanings when they are not obvious. Identify informational or source-summary tables as references to read/use, and distinguish them from response templates to complete. For fill-in tables, say what belongs in each field and what evidence or source should support the entry. For evidence or comparison tables, distinguish claims supplied by sources from judgments the learner must make, and state what the evidence does and does not support. For rubrics, say how criteria are scored and how the pass threshold is applied. Do not rely on a title or column headings alone. Keep the explanation to one sentence when that is enough, and do not repeat what nearby instructions already explain.
+
 ---
 
 ## ROADMAP.md
@@ -45,6 +49,8 @@ diagnostic".
 
 ## Stages
 
+Use this as the learning-path overview, not a response form: each row is one stage, the linked file contains its instructions, the gate summary describes the evidence to produce, the effort estimate is for sizing rather than a deadline, and the status shows progression. Open the linked file for the active stage's tasks.
+
 | Stage file | Title | Quest hook (one line) | Gate criteria summary | Bloom focus | Effort estimate (sizing only) | Status |
 |---|---|---|---|---|---|---|
 | [STAGE-001.md](stages/STAGE-001.md) | <Title> | <Narrative hook> | <What the learner must produce> | <Bloom> | <~X focused hours / sessions> | Active |
@@ -63,6 +69,8 @@ Status values: `Not started`, `Active`, `Passed`, `Likely already mastered — c
 **Assumptions:** No time availability given; stage estimates assume ~30–45 minute sessions.
 
 **Domain branch:** knowledge-heavy (secondary: procedural-physical) — the bottleneck is editing decisions, workflow, and diagnosing weak cuts.
+
+Use this as the learning-path overview, not a response form: each row is one stage, the linked file contains its instructions, the gate summary describes the evidence to produce, the effort estimate is for sizing rather than a deadline, and the status shows progression. Open the linked file for the active stage's tasks.
 
 | Stage file | Title | Quest hook (one line) | Gate criteria summary | Bloom focus | Effort estimate (sizing only) | Status |
 |---|---|---|---|---|---|---|
@@ -87,6 +95,8 @@ forward only.
 
 Append-only. Newest entries go at the bottom. One row per event.
 
+This is a coach-maintained history, not a form to fill in: each row records one learner event; date and stage identify it, event/result/score summarize the outcome, evidence links or summarizes the submitted work, and notes capture feedback. Use it to review progress; the coach appends entries.
+
 | Date (UTC) | Stage | Event | Gate result | Score | Evidence / artifact | Feedback / notes |
 |---|---|---|---|---|---|---|
 | <YYYY-MM-DD> | <stage> | <Stage completed / Gate attempt / Gate result / Remediation inserted> | <result or —> | <score or —> | <link or summary> | <learner evidence or notes> |
@@ -97,6 +107,8 @@ Events to log: `Stage completed`, `Gate attempt — fail`, `Gate attempt — pas
 ### Example (populated PROGRESS section)
 
 ```markdown
+Each row records one learner event; use this history to review submitted evidence, results, and feedback. The coach, not the learner, appends these records.
+
 | Date (UTC) | Stage | Event | Gate result | Score | Evidence / artifact | Feedback / notes |
 |---|---|---|---|---|---|---|
 | 2026-01-11 | [STAGE-001.md](stages/STAGE-001.md) | Stage completed | Pass | 8/10 (80%) | `first-cut.mp4` | Met the foundational criteria; proceed to [STAGE-002.md](stages/STAGE-002.md). |
@@ -212,7 +224,7 @@ Include one matching checkbox link in the Table of contents & progress for every
 
 ### Rubric (criterion-referenced)
 
-Score each criterion 0–2: **0 = not shown, 1 = partly shown, 2 = clearly met.** Total is divided by `2 × number of criteria`. **Pass threshold: 80%** (for 5 criteria, at least 8 of 10 points). *If a different threshold is used, state it and why.*
+Use this rubric to self-check gate evidence and see how the coach will score it: each row is one criterion, the Bloom level names its intended thinking skill, and the final column describes observable evidence for full credit. Score each criterion 0–2 (0 = not shown, 1 = partly shown, 2 = clearly met), divide the total by `2 × number of criteria`, and pass at **80% or higher**. If a different threshold is used, state it and why.
 
 | # | Observable criterion (what the learner must show or produce) | Bloom level | Evidence that earns 2 |
 |---|---|---|---|
@@ -242,6 +254,8 @@ Score each criterion 0–2: **0 = not shown, 1 = partly shown, 2 = clearly met.*
 ### Gate task (production required)
 Run the 5-minute roleplay in this chat: I will play a skeptical procurement manager asking for a 15% discount, and you will respond in character here. No separate file is required. After the roleplay, reply in this chat with these five lines: `Worked: ...`, `Evidence: ...`, `Missed: ...`, `I would change: ...`, `Next practice: ...`. I will evaluate the roleplay and critique against the rubric below, give targeted feedback, and record the gate result in `PROGRESS.md`.
 
+Use this rubric to self-check the roleplay and see how it will be scored: each row is a criterion, Bloom level identifies its target, and the last column states observable evidence for full credit. Score each criterion 0–2 (0 = not shown, 1 = partly shown, 2 = clearly met); at least 8 of 10 points (80%) passes.
+
 | # | Observable criterion (what the learner must show or produce) | Bloom level | Evidence that earns 2 |
 |---|---|---|---|
 | 1 | Opens with a question that surfaces the counterpart's underlying interest | Apply | Asks at least one open question and uses the answer later. |
@@ -249,8 +263,6 @@ Run the 5-minute roleplay in this chat: I will play a skeptical procurement mana
 | 3 | Offers a trade or condition instead of a unilateral concession | Apply | Ties any concession to a specific return term. |
 | 4 | Handles the hard pushback without capitulating | Evaluate | Responses to "that's our final number" hold the anchor or ask for criteria. |
 | 5 | Self-critique identifies a specific, evidence-based improvement | Evaluate | Quotes a line from the transcript and proposes a better alternative. |
-
-**Pass threshold: 80%** — at least 8 of 10 points.
 ```
 
 ---
@@ -289,6 +301,8 @@ How it changes: add terms as they appear, keep the list alphabetized, and avoid
 duplicate entries. Explain terms in context as well as listing them here.
 -->
 # Glossary
+
+Use this as a reference when a term is unfamiliar, not as a worksheet: each row gives one term's plain-language meaning and how it is used in this learning system.
 
 | Term (A–Z) | Plain-language definition | How it is used here |
 |---|---|---|

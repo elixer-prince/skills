@@ -17,7 +17,8 @@
         "The guide includes 2–3 anchored resource links, each with the note 'verify this link is live and current', plus the search queries used; free resources are preferred and any paid resource is labeled optional with a free alternative.",
         "The gate rubric has 3–5 observable criteria each tagged with a Bloom's level and an explicit pass threshold (default 80%); PROGRESS.md is an append-only ledger with an explicit append-only rule and a dated initial entry; CHANGELOG.md records initial setup with a UTC ISO 8601 timestamp (YYYY-MM-DDTHH:MM:SSZ).",
         "Infrastructure events such as skill updates and template changes go in CHANGELOG.md with a [system] tag and never in PROGRESS.md.",
-        "Every learner-facing activity states what to submit, how and where to submit it, and what the coach will do; chat-only work explicitly says to reply in the current chat and that no separate file is required, while required files have an exact repository-relative path and complete copy-ready template."
+        "Every learner-facing activity states what to submit, how and where to submit it, and what the coach will do; chat-only work explicitly says to reply in the current chat and that no separate file is required, while required files have an exact repository-relative path and complete copy-ready template.",
+        "Every learner-facing table has nearby prose before it that explains its purpose and the learner's action; tables are identified as references/records versus forms to complete, field entries identify their evidence or source, evidence/comparison tables distinguish provided claims from learner judgment and state limits, and rubrics explain criterion scoring and how the pass threshold applies."
       ],
       "expectations": [
         "ROADMAP.md lists all stages from fundamentals to the goal (at least 4 stages), each with a title, one-line quest hook, gate criteria summary, effort estimate, and Bloom focus; no stage is omitted.",
@@ -28,7 +29,8 @@
         "The guide includes 2–3 anchored resource links, each with the note 'verify this link is live and current', plus the search queries used; free resources are preferred and any paid resource is labeled optional with a free alternative.",
         "The gate rubric has 3–5 observable criteria each tagged with a Bloom's level and an explicit pass threshold (default 80%); PROGRESS.md is an append-only ledger with an explicit append-only rule and a dated initial entry; CHANGELOG.md records initial setup with a UTC ISO 8601 timestamp (YYYY-MM-DDTHH:MM:SSZ).",
         "Infrastructure events such as skill updates and template changes go in CHANGELOG.md with a [system] tag and never in PROGRESS.md.",
-        "Every learner-facing activity states what to submit, how and where to submit it, and what the coach will do; chat-only work explicitly says to reply in the current chat and that no separate file is required, while required files have an exact repository-relative path and complete copy-ready template."
+        "Every learner-facing activity states what to submit, how and where to submit it, and what the coach will do; chat-only work explicitly says to reply in the current chat and that no separate file is required, while required files have an exact repository-relative path and complete copy-ready template.",
+        "Every learner-facing table has nearby prose before it that explains its purpose and the learner's action; tables are identified as references/records versus forms to complete, field entries identify their evidence or source, evidence/comparison tables distinguish provided claims from learner judgment and state limits, and rubrics explain criterion scoring and how the pass threshold applies."
       ]
     },
     {

@@ -2,7 +2,9 @@
   "name": "skills",
   "private": true,
   "scripts": {
-    "prepare": "husky"
+    "prepare": "husky",
+    "eval": "node scripts/evaluate.mjs",
+    "test": "node --test"
   },
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
