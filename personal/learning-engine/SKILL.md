@@ -149,6 +149,21 @@ When an activity requires a saved file, explicitly say the file is required, sta
 
 If an activity requires or accepts another channel or format (for example, an audio/video attachment or live performance), name that channel/format and exactly where and how to provide or perform the work. If it is an attachment, specify what to attach to which chat/message; if it is live, name the session/channel and how the coach will participate or observe. State whether a separate file is required, what fallback to use if the named channel is unavailable, and how you will review the evidence. Never imply that a local path, external service, or attachment is accessible unless the instructions explain how to provide access.
 
+Choose the cheapest evidence channel that can carry the evidence, in this order:
+1. Text or numbers the learner produces from an objective tool (WPM, accuracy, count, or a written self-critique).
+2. A single image or screenshot.
+3. A short audio or video clip.
+
+Require video only when the evidence genuinely depends on motion over time and no still or number can carry it. Never require a video when numbers plus one screenshot demonstrate the same criterion.
+
+Stage media lives under the learning-system root at `stages/media/`, never inside a stage folder:
+- Images: `stages/media/images/<descriptive-slug>.<ext>`
+- Video: `stages/media/videos/<descriptive-slug>/` with the original file and, when frames are extracted, `frame_001.jpg`, `frame_002.jpg`, ... in order.
+
+Use a short descriptive slug (for example, `home-row-left-hand` or `stage-001-baseline-attempt`). Link media from the activity with a relative path; do not embed an image or video the learner has not yet produced.
+
+If the evidence channel is video and the learner's agent cannot view video directly, use either (a) extract frames with `ffmpeg -i <video> -vf fps=1 stages/media/videos/<slug>/frame_%03d.jpg` and read them in order, or (b) if the agent has no image input, ask for a written self-critique against the activity checklist. If you have shell or file-write permission and the learner has placed the video in the workspace, run the extraction command yourself and tell the learner what files you created. If you cannot run it, give the exact command and path for the learner to run. Do not imply you can view video or images unless the learner's environment supports it.
+
 **No forward dependencies in learner-facing sequences:** within a stage, phase, or ordered activity, introduce an example, explanation, term, resource, or artifact before asking the learner to use or rely on it. Never direct the learner to material that appears only in a later step or section as if it were already available (for example, “use the worked example below” from an earlier section). If an earlier activity needs that material, include it before or within that activity, or move/defer the activity. Before delivering staged instructions, read them in learner-facing order and audit every activity for dependencies on later content. Table-of-contents links may point ahead for navigation, but are not a substitute for introducing required content first.
 
 **Persisting stage activity:**

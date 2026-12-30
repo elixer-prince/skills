@@ -10,7 +10,7 @@ Every learner-facing activity in a stage packet must say **what to submit**, **h
 
 If an activity requires a saved file, explicitly say the file is required, name its exact filename and repository-relative path, provide short tool-neutral save instructions, and put the complete copy-ready **blank** file template in the activity with every required heading and prompt. Do not fill the fields or supply a finished answer. Tell the learner to save their own work at that path, then reply in this chat with confirmation and the path. State what you will assess or update. Do not make a chat-only activity create a file unnecessarily. If the learner asks you to save or transcribe their answer, first show the exact path and proposed content and wait for approval; after approval, copy only what they supplied without edits.
 
-If an activity requires or accepts a non-text format, name the exact available channel and action (for example, attach the recording to this chat, or perform the roleplay in this chat while the coach plays the counterpart). State how the coach will access and review it, whether a separate file is required, and the fallback if the channel is unavailable. Use only a channel supported in the current environment; if an external link is used, require access for the coach and tell the learner to paste the link in this chat.
+If an activity requires or accepts a non-text format, name the exact available channel and action (for example, attach the recording to this chat, or perform the roleplay in this chat while the coach plays the counterpart). State how the coach will access and review it, whether a separate file is required, and the fallback if the channel is unavailable. Use only a channel supported in the current environment; if an external link is used, require access for the coach and tell the learner to paste the link in this chat. If the activity names a video, image, or other non-text channel, name the fallback channel and how to provide it; media paths follow the `stages/media/images/` and `stages/media/videos/<slug>/` convention.
 
 ## Learner-facing tables
 
@@ -409,6 +409,7 @@ learning/{goal-slug}/
   PROGRESS.md   append-only completion ledger
   CHANGELOG.md  plan and system changes
   GLOSSARY.md   domain terms
+  stages/media/ — learner-recorded images and videos (images/, videos/<slug>/)
   stages/
     STAGE-002/  one folder per new stage packet
       00-index.md
