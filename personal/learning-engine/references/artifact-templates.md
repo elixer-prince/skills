@@ -204,6 +204,7 @@ This is both navigation and the saved checklist for this stage. Every list entry
 
 ### Concepts
 <Concise, usable explanation of the stage's core concepts in short headed chunks. Any worked example or model must use a clearly unrelated topic/example, not the active task's answer. Use plain language, simple diagrams/tables when useful, explain unfamiliar terms on first use, and clearly label optional deeper theory. Avoid dense walls of text.>
+<Include an inline image or diagram here when a visual makes the concept clearer; see the visual-aid rule in SKILL.md.>
 
 **Learning guide review:** Reply `Learning guide reviewed` in this chat when you have read this section; no separate file is required. I will record the confirmation and answer any question you include before you continue.
 
