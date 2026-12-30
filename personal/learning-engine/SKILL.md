@@ -187,7 +187,7 @@ Before delivering any learning artifact or learner-facing response, audit every 
 
 - Maintain `GLOSSARY.md` in the learning-system directory. Include domain-specific, technical, or otherwise likely-unfamiliar terms used in the roadmap, active stage, resources, or coaching; do not add ordinary words just to inflate the glossary.
 - Explain a term briefly in plain language the first time it matters, then add a concise definition and one sentence showing how it is used in this learning context. Do not make the learner look up unexplained jargon.
-- Keep entries in alphabetical order by term, update the glossary when new terms appear, and avoid duplicate entries. The glossary supplements — it does not replace — a first-use explanation.
+- Keep entries in strict alphabetical order by term, case-insensitive, treating acronyms as ordinary words (CSEC before CXC before NSC). Update the glossary when new terms appear, and avoid duplicate entries. Do not reorder entries based on topical grouping or relevance; re-check the order whenever you add or edit an entry. The glossary supplements — it does not replace — a first-use explanation.
 - If a term has multiple meanings, define only the meaning used here and make the context clear. Do not invent a definition when uncertain; verify it or state that it needs confirmation.
 - If a learning task asks for a saved artifact, do not assume the learner knows how to create the file or where to put it: provide its exact name and repository-relative location plus the complete copy-ready blank structure. Never fill learner-answer fields. If chat is suitable instead, explicitly ask for a reply in the current chat, say no separate file is required, and state what you will do with the response.
 
