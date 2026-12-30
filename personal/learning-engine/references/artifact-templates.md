@@ -14,6 +14,22 @@ If an activity requires or accepts a non-text format, name the exact available c
 
 ## Learner-facing tables
 
+### Example (comparison row with no supported overlap)
+
+This illustrative row shows how to cite both source locators and give full credit to a well-supported negative finding; it is an example, not a claim about real sources.
+
+| Source A evidence (locator) | Source B evidence (locator) | Supported overlap (or 'none established' with reason) |
+|---|---|---|
+| “The bank widened after the storm.” (`A, §2, para. 3`) | “The bank raised its interest rate.” (`B, §4, para. 1`) | none established — shared term only: Source A uses “bank” for a river edge, while Source B uses it for a financial institution. |
+
+### Example (priority-ranking row supported by recurrence)
+
+This illustrative row demonstrates how a recurrence pattern can support a priority; it is not a claim about a real curriculum.
+
+| Rank | Priority | Evidence reason |
+|---|---|---|
+| 1 | Unit 1 content | Appears in Grades 7, 8, and 9 — Unit 1 (recurrence across all three grades). |
+
 Before delivering a learning artifact or response, audit every table the learner will see. Add brief prose immediately before each table that explains why it appears and what the learner should do with it; explain row and column meanings when they are not obvious. Identify informational or source-summary tables as references to read/use, and distinguish them from response templates to complete. For fill-in tables, say what belongs in each field and what evidence or source should support the entry. For evidence or comparison tables, distinguish claims supplied by sources from judgments the learner must make, and state what the evidence does and does not support. For rubrics, say how criteria are scored and how the pass threshold is applied. Do not rely on a title or column headings alone. Keep the explanation to one sentence when that is enough, and do not repeat what nearby instructions already explain.
 
 ---
