@@ -338,14 +338,15 @@ Use this as a reference when a term is unfamiliar, not as a worksheet: each row 
 ## Status
 
 - Stage 001 — passed {YYYY-MM-DD}
-- Stage 002 — in progress
+- Stage 002 — [in progress](learning/{goal-slug}/stages/STAGE-002.md)
 - Stage 003 — not started
+
+This list is the single derived view of stage progression. Update it on every gate pass: mark the newly passed stage with its date, and move the active-stage link to the next stage file (or mark "all stages complete" if the final stage passed). PROGRESS.md is authoritative if they disagree.
 
 ## Start here
 
 - [ROADMAP.md](learning/{goal-slug}/ROADMAP.md) — full plan and stage overview
 - [PROGRESS.md](learning/{goal-slug}/PROGRESS.md) — detailed completion ledger
-- [STAGE-XXX.md](learning/{goal-slug}/stages/STAGE-XXX.md) — active stage
 - [CHANGELOG.md](learning/{goal-slug}/CHANGELOG.md) — changes to the plan
 - [GLOSSARY.md](learning/{goal-slug}/GLOSSARY.md) — domain terms
 
@@ -376,6 +377,7 @@ Placeholders:
 - `{goal-slug}` — directory slug
 - `{skill-name}` — name of the skill running this workflow
 - `{YYYY-MM-DD}` — date of the pass
+- `{NNN}` — zero-padded 3-digit number of the currently active stage; the active-stage link points at `learning/{goal-slug}/stages/STAGE-{NNN}.md`
 - Status list: one line per stage — "Stage NNN — passed YYYY-MM-DD", "Stage NNN — in progress", or "Stage NNN — not started"
 
 ### Example (populated CHANGELOG entry)
