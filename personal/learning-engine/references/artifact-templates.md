@@ -164,7 +164,7 @@ This is both navigation and the saved checklist for this stage. Every list entry
   - [ ] [Warm-up retrieval](#warm-up-retrieval)
   - [ ] [Quick Win production](#quick-win-production)
 - [ ] [Prerequisite retrieval check](#2-prerequisite-retrieval-check)
-- [ ] [Guide review](#3-guide)
+- [ ] [Learning guide review](#3-learning-guide)
 - [ ] [Practice assignments](#4-practice-assignments)
   - [ ] [Practice 1: <short title>](#practice-1)
   - [ ] [Practice 2: <short title>](#practice-2)
@@ -200,12 +200,12 @@ This is both navigation and the saved checklist for this stage. Every list entry
 **How to submit:** Reply in this chat; no separate file is required.
 **What I will do:** <How the coach will identify prerequisite gaps, explain/reteach, or confirm readiness.>
 
-## 3. Guide
+## 3. Learning guide
 
 ### Concepts
 <Concise, usable explanation of the stage's core concepts in short headed chunks. Any worked example or model must use a clearly unrelated topic/example, not the active task's answer. Use plain language, simple diagrams/tables when useful, explain unfamiliar terms on first use, and clearly label optional deeper theory. Avoid dense walls of text.>
 
-**Guide review:** Reply `Guide reviewed` in this chat when you have read this section; no separate file is required. I will record the confirmation and answer any question you include before you continue.
+**Learning guide review:** Reply `Learning guide reviewed` in this chat when you have read this section; no separate file is required. I will record the confirmation and answer any question you include before you continue.
 
 When a concept or instruction relies on a resource, link its natural title or phrase directly to the specific page. Do not leave a named resource as plain text or make the learner scroll to the References list to open it. Every resource linked in the guide must also appear in the complete References list.
 
