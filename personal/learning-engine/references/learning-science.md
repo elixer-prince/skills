@@ -69,7 +69,7 @@ Justin Sung's learning framework (as popularized through his courses and videos)
 
 ## Practical caveats
 
-- Source verification is rigor: compare a claim with the relevant authoritative evidence. Making the learner read a whole syllabus or document just to find a few relevant details is tedium; extract those details and ask the learner to judge them.
+- Source verification is rigor: research and cite authoritative sources for coach-authored teaching materials or independent learner resource requests. Do not extract, compare, or decide evidence when source checking is assigned to the learner; coach them through a search and assessment method so the evidence choices and conclusions remain theirs.
 - Effects depend on domain and prior knowledge. Beginners may need worked examples and brief explanation before retrieval attempts; experts benefit from more generation and interleaving.
 - Retrieval attempts should be followed by feedback or correction; errorful practice without correction can entrench mistakes.
 - Interleaving is not random cramming: it mixes related, confusable categories or sub-skills with enough repetition to learn each.

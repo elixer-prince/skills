@@ -2,7 +2,7 @@
 
 Use this reference after [Step 1](../SKILL.md#step-1--classify-the-skill-domain). It tells you how the Quick Win, practice, gate task, and artifact format differ across the three branches. Pick one **primary** branch; note a secondary only if the goal genuinely straddles two.
 
-For every activity, state the exact work/evidence to submit, how and where to submit it, and what the coach will do with it. Unless a saved artifact or another format is necessary, ask for a reply in the current chat, explicitly say no separate file is required, and explain the feedback/review action. When a file is required, use the exact repository-relative path and complete copy-ready template specified in [the activity submission directions](artifact-templates.md#activity-submission-directions). For media or live performance, use an available chat attachment or live channel, explain exactly how to provide or perform it, and give the access/fallback and review instructions.
+For every activity, state the exact work/evidence the learner should produce, how and where to submit it, and what the coach will do with it. Do not produce or complete that work for the learner. Unless a saved artifact or another format is necessary, ask for a reply in the current chat, explicitly say no separate file is required, and explain the feedback/review action. When a file is required, use the exact repository-relative path and complete copy-ready blank template specified in [the activity submission directions](artifact-templates.md#activity-submission-directions). For media or live performance, use an available chat attachment or live channel, explain exactly how to provide or perform it, and give the access/fallback and review instructions.
 
 ## How to classify
 

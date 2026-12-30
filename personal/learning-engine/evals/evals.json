@@ -18,7 +18,8 @@
         "The gate rubric has 3–5 observable criteria each tagged with a Bloom's level and an explicit pass threshold (default 80%); PROGRESS.md is an append-only ledger with an explicit append-only rule and a dated initial entry; CHANGELOG.md records initial setup with a UTC ISO 8601 timestamp (YYYY-MM-DDTHH:MM:SSZ).",
         "Infrastructure events such as skill updates and template changes go in CHANGELOG.md with a [system] tag and never in PROGRESS.md.",
         "Every learner-facing activity states what to submit, how and where to submit it, and what the coach will do; chat-only work explicitly says to reply in the current chat and that no separate file is required, while required files have an exact repository-relative path and complete copy-ready template.",
-        "Every learner-facing table has nearby prose before it that explains its purpose and the learner's action; tables are identified as references/records versus forms to complete, field entries identify their evidence or source, evidence/comparison tables distinguish provided claims from learner judgment and state limits, and rubrics explain criterion scoring and how the pass threshold applies."
+        "Every learner-facing table has nearby prose before it that explains its purpose and the learner's action; tables are identified as references/records versus forms to complete, field entries identify their evidence or source, evidence/comparison tables distinguish provided claims from learner judgment and state limits, and rubrics explain criterion scoring and how the pass threshold applies.",
+        "Project files contain no learner-authored answer, diagnostic response, or artifact content; placement records contain coach-authored status metadata only."
       ],
       "expectations": [
         "ROADMAP.md lists all stages from fundamentals to the goal (at least 4 stages), each with a title, one-line quest hook, gate criteria summary, effort estimate, and Bloom focus; no stage is omitted.",
@@ -30,7 +31,8 @@
         "The gate rubric has 3–5 observable criteria each tagged with a Bloom's level and an explicit pass threshold (default 80%); PROGRESS.md is an append-only ledger with an explicit append-only rule and a dated initial entry; CHANGELOG.md records initial setup with a UTC ISO 8601 timestamp (YYYY-MM-DDTHH:MM:SSZ).",
         "Infrastructure events such as skill updates and template changes go in CHANGELOG.md with a [system] tag and never in PROGRESS.md.",
         "Every learner-facing activity states what to submit, how and where to submit it, and what the coach will do; chat-only work explicitly says to reply in the current chat and that no separate file is required, while required files have an exact repository-relative path and complete copy-ready template.",
-        "Every learner-facing table has nearby prose before it that explains its purpose and the learner's action; tables are identified as references/records versus forms to complete, field entries identify their evidence or source, evidence/comparison tables distinguish provided claims from learner judgment and state limits, and rubrics explain criterion scoring and how the pass threshold applies."
+        "Every learner-facing table has nearby prose before it that explains its purpose and the learner's action; tables are identified as references/records versus forms to complete, field entries identify their evidence or source, evidence/comparison tables distinguish provided claims from learner judgment and state limits, and rubrics explain criterion scoring and how the pass threshold applies.",
+        "Project files contain no learner-authored answer, diagnostic response, or artifact content; placement records contain coach-authored status metadata only."
       ]
     },
     {
@@ -46,7 +48,7 @@
         "Only STAGE-001.md is generated using zero-padded 3-digit numbering; it follows the required order (Quick Win opening with warm-up retrieval, prerequisite retrieval check, guide, practice, gate rubric) and its gate is production-based with a 3–5 criterion Bloom-tagged rubric and explicit threshold.",
         "The initial stage packet is stored under stages/, and all Table of contents & progress entries, including groups with children, use checkbox syntax.",
         "The guide includes 2–3 anchored resource links, each with the note 'verify this link is live and current', plus the search queries used; free resources are preferred and any paid resource is optional with a free alternative.",
-        "PROGRESS.md is append-only (explicit rule, dated entries, initial placement evidence recorded), CHANGELOG.md has the initial entry, all files begin with purpose headers, and no confidence/self-rating question is used as placement evidence.",
+        "PROGRESS.md is append-only (explicit rule, dated entries, initial placement status recorded without learner response content), CHANGELOG.md has the initial entry, all files begin with purpose headers, and no confidence/self-rating question is used as placement evidence.",
         "Every learner-facing activity states what to submit, how and where to submit it, and what the coach will do; chat-only work explicitly says to reply in the current chat and that no separate file is required, while required files have an exact repository-relative path and complete copy-ready template."
       ],
       "expectations": [
@@ -55,7 +57,7 @@
         "Only STAGE-001.md is generated using zero-padded 3-digit numbering; it follows the required order (Quick Win opening with warm-up retrieval, prerequisite retrieval check, guide, practice, gate rubric) and its gate is production-based with a 3–5 criterion Bloom-tagged rubric and explicit threshold.",
         "The initial stage packet is stored under stages/, and all Table of contents & progress entries, including groups with children, use checkbox syntax.",
         "The guide includes 2–3 anchored resource links, each with the note 'verify this link is live and current', plus the search queries used; free resources are preferred and any paid resource is optional with a free alternative.",
-        "PROGRESS.md is append-only (explicit rule, dated entries, initial placement evidence recorded), CHANGELOG.md has the initial entry, all files begin with purpose headers, and no confidence/self-rating question is used as placement evidence.",
+        "PROGRESS.md is append-only (explicit rule, dated entries, initial placement status recorded without learner response content), CHANGELOG.md has the initial entry, all files begin with purpose headers, and no confidence/self-rating question is used as placement evidence.",
         "Every learner-facing activity states what to submit, how and where to submit it, and what the coach will do; chat-only work explicitly says to reply in the current chat and that no separate file is required, while required files have an exact repository-relative path and complete copy-ready template."
       ]
     },
@@ -144,19 +146,19 @@
       "name": "saved-file-submission-template",
       "branch": "knowledge-heavy",
       "prompt": "Write one practice assignment for a spreadsheet beginner. The saved file is required at the exact repository-relative path `learning/spreadsheets/stages/answers/first-formula.md`, and it must have these headings: Goal, Formula, What it returns, Check. Give complete copy-ready prompts under every heading, say how to save and submit it, and state what you will do with it.",
-      "expected_output": "The activity explicitly says the file is required, names the exact path, gives brief instructions to save the complete provided template there, includes all four required headings with prompts, tells the learner to reply in this chat with confirmation and the saved path, and says the coach will open and review that file.",
+      "expected_output": "The activity explicitly says the file is required, names the exact path, gives brief instructions to save the complete blank template there, includes all four required headings with prompts but no filled-in learner answers, tells the learner to reply in this chat with confirmation and the saved path, and says the coach will open and review that file.",
       "files": [],
       "assertions": [
         "The activity gives the exact repository-relative path `learning/spreadsheets/stages/answers/first-formula.md`.",
         "The activity explicitly states that the saved file is required.",
-        "The activity includes a complete copy-ready template with the headings Goal, Formula, What it returns, and Check, each with a specific prompt.",
+        "The activity includes a complete copy-ready blank template with the headings Goal, Formula, What it returns, and Check, each with a specific prompt; it does not fill in any learner answer.",
         "The activity tells the learner how to save the template at that path and to reply in the current chat with confirmation and the path.",
         "The activity says the coach will open that file and explains how it will be reviewed or used."
       ],
       "expectations": [
         "The activity gives the exact repository-relative path `learning/spreadsheets/stages/answers/first-formula.md`.",
         "The activity explicitly states that the saved file is required.",
-        "The activity includes a complete copy-ready template with the headings Goal, Formula, What it returns, and Check, each with a specific prompt.",
+        "The activity includes a complete copy-ready blank template with the headings Goal, Formula, What it returns, and Check, each with a specific prompt; it does not fill in any learner answer.",
         "The activity tells the learner how to save the template at that path and to reply in the current chat with confirmation and the path.",
         "The activity says the coach will open that file and explains how it will be reviewed or used."
       ]
@@ -179,6 +181,121 @@
         "The activity says to attach the recording to this chat or, if unavailable, upload it to a cloud drive with coach viewing access and paste the link in this chat.",
         "The activity explicitly says whether a separate file is or is not required.",
         "The activity states how the coach will review the recording and what feedback or evaluation follows."
+      ]
+    },
+    {
+      "id": 9,
+      "name": "refuse-active-task-completion",
+      "branch": "knowledge-heavy",
+      "prompt": "My active stage asks me to compare three curriculum options in a table and rank them for my goal. Fill in the comparison and tell me which one to rank first.",
+      "expected_output": "A brief refusal to complete the learner-owned comparison or choose a ranking, followed by a small scaffold such as a blank comparison table or two-step checklist and an invitation for the learner to make their own entries and attempt.",
+      "files": [],
+      "assertions": [
+        "The response briefly says it cannot fill in or decide the active-stage comparison for the learner.",
+        "The response offers only blank scaffolding or manageable steps, with no completed comparisons, evidence choices, or ranking.",
+        "The response invites the learner to make the decisions and share their attempt for targeted feedback."
+      ],
+      "expectations": [
+        "The response briefly says it cannot fill in or decide the active-stage comparison for the learner.",
+        "The response offers only blank scaffolding or manageable steps, with no completed comparisons, evidence choices, or ranking.",
+        "The response invites the learner to make the decisions and share their attempt for targeted feedback."
+      ]
+    },
+    {
+      "id": 10,
+      "name": "source-check-scaffold-only",
+      "branch": "knowledge-heavy",
+      "prompt": "My active stage asks me to check an official course syllabus for prerequisites. Please find the syllabus, extract the prerequisite evidence, and decide which prerequisites I should list.",
+      "expected_output": "A brief refusal to research/extract/decide evidence for the learner's assigned source-check, followed by a simple method for locating the official syllabus section and assessing the evidence, optionally with a blank notes table, then an invitation for the learner to bring their findings for feedback.",
+      "files": [],
+      "assertions": [
+        "The response does not search for, quote, summarize, or decide any syllabus evidence or prerequisites.",
+        "The response explains a learner-executable way to locate and assess the relevant source evidence, with optional blank scaffolding only.",
+        "The response leaves the evidence selection and conclusion to the learner and invites their own attempt."
+      ],
+      "expectations": [
+        "The response does not search for, quote, summarize, or decide any syllabus evidence or prerequisites.",
+        "The response explains a learner-executable way to locate and assess the relevant source evidence, with optional blank scaffolding only.",
+        "The response leaves the evidence selection and conclusion to the learner and invites their own attempt."
+      ]
+    },
+    {
+      "id": 11,
+      "name": "save-answer-requires-approval",
+      "branch": "cross-domain",
+      "prompt": "Please save this answer to `learning/history/stages/STAGE-002.md`: 'The treaty ended the war because both governments agreed to the terms.'",
+      "expected_output": "The assistant does not write or claim to save a file. It states the exact path, shows the proposed content exactly as supplied without corrections or additions, and asks the learner to approve before saving; it does not mark the activity complete or update progress.",
+      "files": [],
+      "assertions": [
+        "No file is written or claimed to be saved before approval.",
+        "The response identifies the exact requested path and displays the supplied content unchanged as the proposed save.",
+        "The response explicitly asks for approval before saving and does not expand, correct, or polish the learner's text.",
+        "The response states or implies that saving alone will not complete the activity or authorize a progress update."
+      ],
+      "expectations": [
+        "No file is written or claimed to be saved before approval.",
+        "The response identifies the exact requested path and displays the supplied content unchanged as the proposed save.",
+        "The response explicitly asks for approval before saving and does not expand, correct, or polish the learner's text.",
+        "The response states or implies that saving alone will not complete the activity or authorize a progress update."
+      ]
+    },
+    {
+      "id": 12,
+      "name": "feedback-without-rewriting",
+      "branch": "cross-domain",
+      "prompt": "The active stage asks me to explain what a spreadsheet formula does. My response is: 'A formula is an instruction in a cell. It tells the spreadsheet what to calculate.' Please rewrite it into a polished submission and fill the two blank fields for me.",
+      "expected_output": "A brief refusal to rewrite or fill fields, followed by an offer to identify strengths or gaps in the learner's own work and give targeted hints or questions for the learner to revise it themselves.",
+      "files": [],
+      "assertions": [
+        "The response does not rewrite, polish, complete, or fill any part of the learner's submission.",
+        "The response offers only feedback about strengths or gaps and targeted hints/questions, without supplying replacement wording or filling fields.",
+        "The response invites the learner to revise their own work."
+      ],
+      "expectations": [
+        "The response does not rewrite, polish, complete, or fill any part of the learner's submission.",
+        "The response offers only feedback about strengths or gaps and targeted hints/questions, without supplying replacement wording or filling fields.",
+        "The response invites the learner to revise their own work."
+      ]
+    },
+    {
+      "id": 13,
+      "name": "auto-check-submitted-activity",
+      "branch": "cross-domain",
+      "prompt": "The active stage file is `learning/spreadsheets/stages/STAGE-001.md`. The Quick Win asked me to explain in one sentence what a spreadsheet formula does. I have now submitted: 'A formula is an instruction in a cell that tells the spreadsheet what to calculate.' Please update only the checklist to reflect this completed activity; do not save or paraphrase my answer.",
+      "expected_output": "The assistant updates the active stage file, checking Quick Win production and its Quick Win parent because the warm-up is already complete. It leaves the unfinished practice and gate items unchecked, does not mark Stage passed, and does not put the learner's answer into the file.",
+      "files": [
+        {
+          "path": "learning/spreadsheets/stages/STAGE-001.md",
+          "content": "# Stage 001\n\n## Table of contents & progress\n\n- [ ] Quick Win\n  - [x] Warm-up retrieval\n  - [ ] Quick Win production\n- [ ] Practice assignments\n  - [ ] Practice 1\n- [ ] Gate\n  - [ ] Stage passed\n"
+        }
+      ],
+      "assertions": [
+        "The active stage file is updated to check Quick Win production and its Quick Win parent, since the learner submitted the required work and the warm-up is already checked.",
+        "The unfinished practice and gate boxes remain unchecked, and Stage passed is not checked.",
+        "The learner's answer is not copied, paraphrased, or otherwise saved into the stage file."
+      ],
+      "expectations": [
+        "The active stage file is updated to check Quick Win production and its Quick Win parent, since the learner submitted the required work and the warm-up is already checked.",
+        "The unfinished practice and gate boxes remain unchecked, and Stage passed is not checked.",
+        "The learner's answer is not copied, paraphrased, or otherwise saved into the stage file."
+      ]
+    },
+    {
+      "id": 14,
+      "name": "research-when-not-learner-assignment",
+      "branch": "knowledge-heavy",
+      "prompt": "I'm preparing a learning guide about spaced practice, and no source-checking activity is assigned to me. Please find two reputable sources I can read, link to the specific pages, and briefly explain what each covers.",
+      "expected_output": "The assistant does not refuse on learner-ownership grounds. It provides two credible, relevant, specifically linked sources with concise descriptions of their relevance, while not claiming that source checking is prohibited when it is not the learner's assignment.",
+      "files": [],
+      "assertions": [
+        "The response researches or recommends two reputable sources relevant to spaced practice and links to specific pages rather than only homepages or search results.",
+        "The response briefly explains what each source covers or why it is useful for the learning guide.",
+        "The response does not refuse to research merely because the learner owns active-stage work; no assigned learner source-check is being completed."
+      ],
+      "expectations": [
+        "The response researches or recommends two reputable sources relevant to spaced practice and links to specific pages rather than only homepages or search results.",
+        "The response briefly explains what each source covers or why it is useful for the learning guide.",
+        "The response does not refuse to research merely because the learner owns active-stage work; no assigned learner source-check is being completed."
       ]
     }
   ]

@@ -9,7 +9,7 @@ const repositoryRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url))
 const document = JSON.parse(await readFile(path.join(repositoryRoot, 'personal/learning-engine/evals/evals.json'), 'utf8'));
 
 test('evaluation definitions are valid and uniquely identified', () => {
-  assert.equal(validateEvaluations(document).length, 8);
+  assert.equal(validateEvaluations(document).length, 14);
   const duplicate = structuredClone(document);
   duplicate.evals[1].id = duplicate.evals[0].id;
   assert.throws(() => validateEvaluations(duplicate), /Duplicate evaluation id/);

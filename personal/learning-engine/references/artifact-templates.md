@@ -1,6 +1,6 @@
 # Artifact templates
 
-Copy these structures when creating the learning-system files. Every file starts with a short HTML-comment header describing what the file is for and how it may change. Paths are relative to the learning-system directory (default `learning/<goal-slug>/`); keep the four system files at its root and put all stage packets in `stages/`. Link mentions of sibling learning-system files to their filenames so they open directly. The agent should create the files directly when possible; if not, give the learner the exact repository-relative path and the complete copy-ready contents rather than only telling them to add headings.
+Copy these structures when creating coach-authored learning-system files. Every file starts with a short HTML-comment header describing what the file is for and how it may change. Paths are relative to the learning-system directory (default `learning/<goal-slug>/`); keep the four system files at its root and put all stage packets in `stages/`. Link mentions of sibling learning-system files to their filenames so they open directly. The coach may create these files directly when possible; if not, give the learner the exact repository-relative path and complete copy-ready coach-authored contents rather than only telling them to add headings. Keep learner-answer fields blank and never copy or paraphrase a learner's response into a file without the explicit request and prior approval required by [`SKILL.md`](../SKILL.md#learner-ownership-and-coaching-boundaries).
 
 Replace `<...>` placeholders with real content. Never ship a template with placeholders still in it.
 
@@ -8,7 +8,7 @@ Replace `<...>` placeholders with real content. Never ship a template with place
 
 Every learner-facing activity in a stage packet must say **what to submit**, **how and where to submit it**, and **what the coach will do with it**. For a response that does not need a saved artifact, use an explicit direction such as: “Reply in this chat with [specific work]. No separate file is required. I will [specific feedback/evaluation/recording action].” A generic “send,” “share,” “tell me,” or “submit” is not a channel instruction.
 
-If an activity requires a saved file, explicitly say the file is required, name its exact filename and repository-relative path, provide short tool-neutral save instructions, and put the complete copy-ready file template in the activity with every required heading and prompt. Tell the learner to save it at that path, then reply in this chat with confirmation and the path. State that you will open that file and what you will assess or update. Do not make a chat-only activity create a file unnecessarily.
+If an activity requires a saved file, explicitly say the file is required, name its exact filename and repository-relative path, provide short tool-neutral save instructions, and put the complete copy-ready **blank** file template in the activity with every required heading and prompt. Do not fill the fields or supply a finished answer. Tell the learner to save their own work at that path, then reply in this chat with confirmation and the path. State what you will assess or update. Do not make a chat-only activity create a file unnecessarily. If the learner asks you to save or transcribe their answer, first show the exact path and proposed content and wait for approval; after approval, copy only what they supplied without edits.
 
 If an activity requires or accepts a non-text format, name the exact available channel and action (for example, attach the recording to this chat, or perform the roleplay in this chat while the coach plays the counterpart). State how the coach will access and review it, whether a separate file is required, and the fallback if the channel is unavailable. Use only a channel supported in the current environment; if an external link is used, require access for the coach and tell the learner to paste the link in this chat.
 
@@ -23,8 +23,8 @@ Before delivering a learning artifact or response, audit every table the learner
 ```markdown
 <!--
 ROADMAP.md — the full learning plan for this goal.
-What it is for: all stages from fundamentals to the goal, with the intake
-evidence, classification, methods, and status.
+What it is for: all stages from fundamentals to the goal, with coach-authored
+placement statuses, classification, methods, and status.
 How it changes: generated in full at setup. On "refresh the roadmap", completed
 rows stay verbatim; only the future portion is regenerated. Never delete
 earlier stages; mark evidenced stages "likely already mastered — confirm with
@@ -32,11 +32,11 @@ diagnostic".
 -->
 # Roadmap: <Goal title>
 
-**Goal / definition of done:** <what the learner will be able to do, in what context>
+**Goal / definition of done:** <coach-authored learning target and observable outcome>
 
-**Intake evidence:** <what they have produced/completed, what they can use without notes, last thing they did and when>
+**Placement status (coach-authored):** <stage status/hypothesis only; do not copy, quote, or paraphrase learner answers, diagnostic responses, or artifact content>
 **Assumptions (unanswered intake):** <explicit assumptions, or "none">
-**Unfamiliar topics or terms:** <what the learner identified as new/unclear, or "none reported">
+**Unfamiliar topics or terms:** <coach-authored topic labels only; do not copy learner wording>
 
 **Domain branch:** <knowledge-heavy | procedural-physical | social-cognitive> (secondary: <... or none>) — <one-line reason>
 **Methods (bounded research):**
@@ -65,7 +65,7 @@ Status values: `Not started`, `Active`, `Passed`, `Likely already mastered — c
 ```markdown
 **Goal / definition of done:** Edit a 60–90 second travel video from raw footage that has clean audio, intentional pacing, and a clear story.
 
-**Intake evidence:** Has edited two phone travel videos in CapCut; knows how to trim and add music; never used a desktop editor or color tools.
+**Placement status:** STAGE-001 is likely already mastered — confirm with diagnostic; later stages remain unconfirmed.
 **Assumptions:** No time availability given; stage estimates assume ~30–45 minute sessions.
 
 **Domain branch:** knowledge-heavy (secondary: procedural-physical) — the bottleneck is editing decisions, workflow, and diagnosing weak cuts.
@@ -95,11 +95,11 @@ forward only.
 
 Append-only. Newest entries go at the bottom. One row per event.
 
-This is a coach-maintained history, not a form to fill in: each row records one learner event; date and stage identify it, event/result/score summarize the outcome, evidence links or summarizes the submitted work, and notes capture feedback. Use it to review progress; the coach appends entries.
+This is a coach-maintained history, not a form to fill in: each row records one learner event; date and stage identify it, event/result/score summarize the outcome, and notes capture coach-authored criterion status or next steps. The submission-reference field may contain only an existing learner-owned path/link, not answer or artifact content; never store, quote, or paraphrase the learner's response. Use it to review progress; the coach appends entries.
 
-| Date (UTC) | Stage | Event | Gate result | Score | Evidence / artifact | Feedback / notes |
+| Date (UTC) | Stage | Event | Gate result | Score | Learner submission reference (if already saved) | Coach notes / next step |
 |---|---|---|---|---|---|---|
-| <YYYY-MM-DD> | <stage> | <Stage completed / Gate attempt / Gate result / Remediation inserted> | <result or —> | <score or —> | <link or summary> | <learner evidence or notes> |
+| <YYYY-MM-DD> | <stage> | <Stage completed / Gate attempt / Gate result / Remediation inserted> | <result or —> | <score or —> | <existing learner-owned path/link or —; never answer content> | <coach-authored status or next step; no answer content> |
 ```
 
 Events to log: `Stage completed`, `Gate attempt — fail`, `Gate attempt — pass`, `Gate result`, `Remediation inserted`.
@@ -109,7 +109,7 @@ Events to log: `Stage completed`, `Gate attempt — fail`, `Gate attempt — pas
 ```markdown
 Each row records one learner event; use this history to review submitted evidence, results, and feedback. The coach, not the learner, appends these records.
 
-| Date (UTC) | Stage | Event | Gate result | Score | Evidence / artifact | Feedback / notes |
+| Date (UTC) | Stage | Event | Gate result | Score | Learner submission reference (if already saved) | Coach notes / next step |
 |---|---|---|---|---|---|---|
 | 2026-01-11 | [STAGE-001.md](stages/STAGE-001.md) | Stage completed | Pass | 8/10 (80%) | `first-cut.mp4` | Met the foundational criteria; proceed to [STAGE-002.md](stages/STAGE-002.md). |
 | 2026-01-12 | [STAGE-002.md](stages/STAGE-002.md) | Gate attempt — fail | Fail | 5/8 (63%) | `rough-cut-v1.mp4` | Met: story spine, clean audio. Missed: opening hook, pacing in middle. Cut one redundant beat, then attach the revised clip to this chat (or paste a coach-accessible link here if attachments are unavailable); no separate critique file is required. I will review the revision against the missed criteria and log the retry. |
@@ -142,7 +142,7 @@ inserted (see [CHANGELOG.md](CHANGELOG.md)) rather than editing history.
 
 ## Table of contents & progress
 
-This is both navigation and the saved checklist for this stage. Every list entry is a Markdown checkbox, including group entries with nested activities. Check an activity only after it is completed or the learner confirms completion; leave unfinished activities unchecked. Check a group entry only when all its child activities are complete. The `Stage passed` item is checked only after the gate passes. Nest related activity checkboxes beneath their checkbox group entries and indent child list items by two spaces; do not use plain bullets for checklist entries or flatten the hierarchy. Keep these checkboxes current in this file so progress can be resumed from the saved file on another device when the learning-system directory is shared or synchronized.
+This is both navigation and the saved checklist for this stage. Every list entry is a Markdown checkbox, including group entries with nested activities. Start all boxes unchecked. After the learner submits an activity's required work or explicitly confirms a non-production activity, the coach automatically checks that activity in the active stage file; this tracks activity completion, not answer quality or mastery. Saving an answer alone counts only when saving/confirming it is the required submission. Check `Stage passed` only after the learner's own gate work passes, and check a group only when all child activities are complete. Nest related activity checkboxes beneath their checkbox group entries and indent child list items by two spaces; do not use plain bullets for checklist entries or flatten the hierarchy. On gate pass, update the completed status boxes and then preserve the stage file unchanged. Saved checklist state can be resumed on another device when the learning-system directory is shared or synchronized.
 
 - [ ] [Quick Win](#1-quick-win-5-15-minutes)
   - [ ] [Warm-up retrieval](#warm-up-retrieval)
@@ -162,7 +162,7 @@ This is both navigation and the saved checklist for this stage. Every list entry
 
 ### Warm-up retrieval
 
-<2–3 recall/apply prompts from the previous stage; for STAGE-001, only from prerequisites the learner has evidenced or the completed diagnostic. If nothing has been taught or evidenced yet, say no prior knowledge is required, show a tiny model/orientation, and invite a low-stakes attempt where "not sure" is acceptable; do not score this as failure.>
+<2–3 recall/apply prompts from the previous stage; for STAGE-001, only from prerequisites the learner has evidenced or the completed diagnostic. If nothing has been taught or evidenced yet, say no prior knowledge is required, demonstrate a method only with a clearly unrelated topic/example, and invite a low-stakes attempt where "not sure" is acceptable; do not score this as failure.>
 
 **Submit:** <The exact response to the prompts.>
 **How to submit:** Reply in this chat; no separate file is required.
@@ -170,16 +170,16 @@ This is both navigation and the saved checklist for this stage. Every list entry
 
 ### Quick Win production
 
-<One small production task and what visible result to keep. For STAGE-001, make this a scaffolded first slice rather than a polished end-goal deliverable.>
+<One small production task and what visible result to keep. For STAGE-001, make this a scaffolded first slice rather than a polished end-goal deliverable. Do not provide its answer.>
 **Done when:** <observable result>
 **Submit:** <The exact work or evidence.>
-**How to submit:** <Default: reply in this chat with the work; no separate file is required. If a file is required, explicitly say so, state its exact path and action, and include the complete copy-ready template. If another channel is needed, state that channel and exact action here.>
+**How to submit:** <Default: reply in this chat with the work; no separate file is required. If a file is required, explicitly say so, state its exact path and action, and include the complete copy-ready blank template without filling learner-answer fields. If another channel is needed, state that channel and exact action here.>
 **What I will do:** <How the coach will review the work and give feedback.>
 
 ## 2. Prerequisite retrieval check
 
-<3–5 short production questions from prerequisites that are necessary for this stage, no multiple choice or true/false. For STAGE-001 with no known prerequisites, explicitly say "No prior knowledge is required" and use this space for a brief orientation plus a worked example, not a pass/fail test.>
-**If this is hard:** <give the plain-language explanation and worked example here, before asking for one retry; do not point to the later Guide>. If a genuinely missing earlier prerequisite still blocks progress, tell the coach — a remediation stage will be inserted without changing your history (recorded in [CHANGELOG.md](CHANGELOG.md)).
+<3–5 short production questions from prerequisites that are necessary for this stage, no multiple choice or true/false. For STAGE-001 with no known prerequisites, explicitly say "No prior knowledge is required" and use this space for a brief orientation plus an unrelated worked example, not a pass/fail test.>
+**If this is hard:** <give the plain-language explanation and a worked example using a clearly unrelated topic, before asking for one retry; do not point to the later Guide or model the active task's answer>. If a genuinely missing earlier prerequisite still blocks progress, tell the coach — a remediation stage will be inserted without changing your history (recorded in [CHANGELOG.md](CHANGELOG.md)).
 **Submit:** <The exact response or retry.>
 **How to submit:** Reply in this chat; no separate file is required.
 **What I will do:** <How the coach will identify prerequisite gaps, explain/reteach, or confirm readiness.>
@@ -187,7 +187,7 @@ This is both navigation and the saved checklist for this stage. Every list entry
 ## 3. Guide
 
 ### Concepts
-<Concise, usable explanation of the stage's core concepts in short headed chunks, with one worked example or model. Use plain language, simple diagrams/tables when useful, explain unfamiliar terms on first use, and clearly label optional deeper theory. Avoid dense walls of text.>
+<Concise, usable explanation of the stage's core concepts in short headed chunks. Any worked example or model must use a clearly unrelated topic/example, not the active task's answer. Use plain language, simple diagrams/tables when useful, explain unfamiliar terms on first use, and clearly label optional deeper theory. Avoid dense walls of text.>
 
 **Guide review:** Reply `Guide reviewed` in this chat when you have read this section; no separate file is required. I will record the confirmation and answer any question you include before you continue.
 
@@ -204,7 +204,7 @@ For `STAGE-001`, start with one small, scaffolded component and keep the gate fo
 
 ### Practice 1
 
-<Assignment — production task, with self-check. State the exact work to submit, how and where to submit it, and what the coach will do with it. Default to a reply in this chat and explicitly say no separate file is required. If a file is required, give its exact filename and repository-relative path, save instructions, and the complete copy-ready template with all required headings/prompts. If another channel is required or accepted, name the supported channel, exact action, access method, fallback, and review action.>
+<Assignment — production task, with self-check. State the exact work to submit, how and where to submit it, and what the coach will do with it. Do not provide or complete the learner's response. Default to a reply in this chat and explicitly say no separate file is required. If a file is required, give its exact filename and repository-relative path, save instructions, and the complete copy-ready blank template with all required headings/prompts. If another channel is required or accepted, name the supported channel, exact action, access method, fallback, and review action.>
 
 ### Practice 2
 
@@ -220,7 +220,7 @@ Include one matching checkbox link in the Table of contents & progress for every
 
 ### Gate task (production required)
 
-<One production task requiring explain/apply/build/teach/roleplay/perform/produce. State exactly what to submit and the conditions, how and where to submit it, and what the coach will evaluate/update. Default to a reply in this chat and explicitly say no separate file is required. If a file is required, explicitly say it is required, give its exact filename and repository-relative path, save instructions, and a complete copy-ready template with all required headings/prompts. If another channel is required or accepted, name the supported channel and exact action, explain how the coach can access/review it, and give the fallback. No multiple choice or true/false.>
+<One production task requiring explain/apply/build/teach/roleplay/perform/produce. Do not provide its answer or complete its artifact. State exactly what to submit and the conditions, how and where to submit it, and what the coach will evaluate/update. Default to a reply in this chat and explicitly say no separate file is required. If a file is required, explicitly say it is required, give its exact filename and repository-relative path, save instructions, and a complete copy-ready blank template with all required headings/prompts. If another channel is required or accepted, name the supported channel and exact action, explain how the coach can access/review it, and give the fallback. No multiple choice or true/false.>
 
 ### Rubric (criterion-referenced)
 
@@ -236,7 +236,7 @@ Use this rubric to self-check gate evidence and see how the coach will score it:
 
 ### Gate result
 
-**On pass:** append a dated entry to [PROGRESS.md](PROGRESS.md), mark this stage Passed in [ROADMAP.md](ROADMAP.md), then generate the next stage file in `stages/` (opening with a warm-up retrieval of this stage).
+**On pass:** append a dated entry to [PROGRESS.md](PROGRESS.md), check `Stage passed` and any completed parent group in this file, mark this stage Passed in [ROADMAP.md](ROADMAP.md), then preserve this completed file and generate the next stage file in `stages/` (opening with a warm-up retrieval of this stage).
 **On fail:** receive targeted feedback per unmet criterion and a retry task; append the attempt to [PROGRESS.md](PROGRESS.md); the next stage is not generated.
 
 ## References
