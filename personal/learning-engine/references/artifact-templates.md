@@ -325,6 +325,59 @@ Use this as a reference when a term is unfamiliar, not as a worksheet: each row 
 | <Term> | <Short, clear definition> | <One sentence showing the term in this learning context.> |
 ```
 
+---
+
+## README.md (workspace)
+
+```markdown
+<!-- README.md — workspace overview. Update the status list on every gate pass. -->
+# {goal-name} — Learning Plan
+
+{One-line description}
+
+## Status
+
+- Stage 001 — passed {YYYY-MM-DD}
+- Stage 002 — in progress
+- Stage 003 — not started
+
+## Start here
+
+- [ROADMAP.md](learning/{goal-slug}/ROADMAP.md) — full plan and stage overview
+- [PROGRESS.md](learning/{goal-slug}/PROGRESS.md) — detailed completion ledger
+- [STAGE-XXX.md](learning/{goal-slug}/stages/STAGE-XXX.md) — active stage
+- [CHANGELOG.md](learning/{goal-slug}/CHANGELOG.md) — changes to the plan
+- [GLOSSARY.md](learning/{goal-slug}/GLOSSARY.md) — domain terms
+
+## How to resume
+
+Paste this to the agent:
+
+> Continue the learning plan in `learning/{goal-slug}`.
+
+The agent reads `AGENTS.md`, opens the active stage, and tells you where you left off.
+
+## Layout
+
+learning/{goal-slug}/
+  ROADMAP.md    plan overview and stage list
+  PROGRESS.md   append-only completion ledger
+  CHANGELOG.md  plan and system changes
+  GLOSSARY.md   domain terms
+  stages/       one file per stage
+
+## Skill
+
+This workspace uses the `{skill-name}` skill.
+```
+
+Placeholders:
+- `{goal-name}` — human-readable goal name
+- `{goal-slug}` — directory slug
+- `{skill-name}` — name of the skill running this workflow
+- `{YYYY-MM-DD}` — date of the pass
+- Status list: one line per stage — "Stage NNN — passed YYYY-MM-DD", "Stage NNN — in progress", or "Stage NNN — not started"
+
 ### Example (populated CHANGELOG entry)
 
 ```markdown
