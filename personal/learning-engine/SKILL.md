@@ -55,9 +55,16 @@ All paths below are relative to this skill folder.
 
 ## Where files live
 
+One learning workspace per repository. This is a hard rule, not a default.
+
+Before creating a workspace, check whether the current repository already contains one: look for `learning/*/ROADMAP.md`, or an existing `learning/` directory containing `ROADMAP.md`.
+
+- If a workspace already exists: do NOT create a second one. Do not write a new `ROADMAP.md`, `PROGRESS.md`, `CHANGELOG.md`, `GLOSSARY.md`, `stages/` directory, or workspace README alongside the existing one. Do not append a second `## Learning workspace:` section to root `AGENTS.md`.
+  - Read its `ROADMAP.md` to identify `<existing goal>`. Tell the learner this repository already contains a learning workspace for `<existing goal>` at `<workspace-path>`, and ask them to create the new learning path in a separate repository. Stop and wait for their reply. There is no in-repo override for this rule.
+
 Create the learning system in the current repository:
 
-- Default directory: `learning/<goal-slug>/` at the repository root (e.g., `learning/video-editing/`). Use an existing system's directory or a user-specified path if one is given.
+- Directory: `learning/<goal-slug>/` at the repository root (e.g., `learning/video-editing/`). This path names the one workspace in the repository.
 - Keep `ROADMAP.md`, `PROGRESS.md`, `CHANGELOG.md`, and `GLOSSARY.md` at the learning-system root. Save every newly generated stage packet in its own folder under `stages/` (for example, `stages/STAGE-001/`). A folder packet contains `00-index.md` and `01-quick-win.md` through `06-references.md`.
 - The five top-level artifact types are `ROADMAP.md`, `PROGRESS.md`, the active stage packet, `CHANGELOG.md`, and `GLOSSARY.md`. The active packet is a folder at `stages/STAGE-XXX/` for new stages, or an existing legacy file at `stages/STAGE-XXX.md`; do not migrate existing single-file packets. Use the shape that exists for the active stage. The learner-owned gate response is separate from the packet.
 - Every file begins with a short HTML-comment header explaining what the file is for and how it may be changed (see [the file templates](references/artifact-templates.md)).
@@ -103,6 +110,8 @@ Read [`references/domain-branches.md`](references/domain-branches.md) for the br
 
 ### Step 2 — Generate ROADMAP.md fully upfront
 
+Before generating `ROADMAP.md`, confirm this repository has no existing `learning/*/ROADMAP.md`, no `ROADMAP.md` directly inside `learning/`, and no `## Learning workspace:` section in root `AGENTS.md`. If any exists, stop and follow the one-workspace-per-repository rule.
+
 Read [`references/artifact-templates.md`](references/artifact-templates.md) and write `ROADMAP.md` with **all stages from fundamentals to the goal**.
 
 - Typical length is 5–9 stages; use as many as the goal honestly needs. A stage is a mastery gate, not a calendar week.
@@ -121,7 +130,7 @@ Read [`references/artifact-templates.md`](references/artifact-templates.md) and 
 - Alongside `ROADMAP.md`, create `PROGRESS.md` and `CHANGELOG.md` from the templates with their header comments, an initial ledger entry, and an initial changelog entry timestamped in UTC. Create `GLOSSARY.md` from its template with relevant terms used in the roadmap; update it after generating the active stage. Do not create any stage packet yet.
 - Generate `README.md` at the repository root using the template in `references/artifact-templates.md`. Fill in goal name, slug, and the initial status list (Stage 001 — in progress, others — not started).
 
-After creating these workspace files, confirm the workspace directory and that `{workspace-path}/ROADMAP.md` exists, then check for `AGENTS.md` at the repository root. Use the actual repository-relative workspace path and the name of the skill running this workflow in place of `{workspace-path}` and `{skill-name}`; do not hardcode either value or leave placeholders in the generated file. If no root `AGENTS.md` exists, create it with a short `## Learning workspace: {workspace-path}` section that identifies `{skill-name}`, points agents to `{workspace-path}/ROADMAP.md` and `{workspace-path}/PROGRESS.md` as the entry point, and states: do not regenerate completed stage packets, whether folder or single file; append learner events to `{workspace-path}/PROGRESS.md` instead. If a root `AGENTS.md` already exists, preserve its contents and append that same section; do not overwrite it.
+After creating these workspace files, confirm the workspace directory and that `{workspace-path}/ROADMAP.md` exists, then check for `AGENTS.md` at the repository root. Use the actual repository-relative workspace path and the name of the skill running this workflow in place of `{workspace-path}` and `{skill-name}`; do not hardcode either value or leave placeholders in the generated file. If no root `AGENTS.md` exists, create it with a short `## Learning workspace: {workspace-path}` section that identifies `{skill-name}`, points agents to `{workspace-path}/ROADMAP.md` and `{workspace-path}/PROGRESS.md` as the entry point, and states: do not regenerate completed stage packets, whether folder or single file; append learner events to `{workspace-path}/PROGRESS.md` instead. If a root `AGENTS.md` already exists but contains no `## Learning workspace:` section, preserve its contents and append one `## Learning workspace: <path>` section; do not overwrite existing content. If a root `AGENTS.md` already contains a `## Learning workspace:` section, a workspace already exists in this repository — apply the one-workspace-per-repository rule above and do not create a second workspace or a second section.
 
 ### Step 3 — Generate the active stage packet `stages/STAGE-001/`
 
@@ -312,3 +321,4 @@ These are rules you must not violate. See [`references/learning-science.md`](ref
 - Enforcing deadlines, streaks, or calendar-based progression.
 - Rewriting completed stage packets (folder or single file), gate results, or old ledger entries during refresh or backfill.
 - Completing learner-owned active-stage tasks, supplying ready-to-submit answers, researching evidence for a learner-assigned source check, or saving learner work without the required request and prior approval.
+- Creating a second learning workspace in a repository that already has one, overwriting an existing workspace README, ROADMAP, or AGENTS.md learning-workspace section, or appending a second learning-workspace section.
