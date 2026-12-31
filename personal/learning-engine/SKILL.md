@@ -165,13 +165,40 @@ Choose the cheapest evidence channel that can carry the evidence, in this order:
 
 Require video only when the evidence genuinely depends on motion over time and no still or number can carry it. Never require a video when numbers plus one screenshot demonstrate the same criterion.
 
+#### Consuming video evidence (top-down):
+
+When an activity receives a video, choose the highest available rung, top-down. Do not skip a rung because a lower one is easier.
+
+**Rung 1 — Native video.** If the current model or tool accepts video input directly, pass the video file to it. If the call is rejected, the tool cannot accept video, or the model is image-only, fall through to rung 2. Never claim the model watched the video; say what was actually read.
+
+**Rung 2 — Contact-sheet / frame tool.** If an installed tool is available, use it:
+- `vidgrid` for general clips and screen recordings (prefer `--changes` for UI recordings so only changed frames are sampled)
+- `clip2context` when you need frames plus a timestamp manifest plus a transcript
+- `watch-skill` for long or URL-based video, or when follow-up questions against an index are expected
+- `video-contact-sheet-mcp` or `agentic-video` if the agent is MCP-based
+
+Read the grid or frames in order; cite timestamps from the manifest. State that the model read frames, not video.
+
+**Rung 3 — Install if missing.** If no tool is installed and the agent has shell, network, and permission, install from these named sources only:
+- `npx skills add Arekosandoru/vidgrid -g --skill vidgrid`
+- `pip install vidgrid` (requires Python 3.9+ and `ffmpeg` on `PATH`)
+- `uvx vidgrid-mcp` for the MCP form
+- `pip install clip2context`
+- `uvx watch-skill`
+
+Before installing, tell the learner what you are installing and why. Do not install from an unnamed or arbitrary package, and do not use `sudo` without asking. If installation is not possible (no shell, no network, or no permission), do not retry blindly; fall through to rung 4 and give the learner the exact one-line command to run.
+
+**Rung 4 — Raw `ffmpeg` fallback.** If `ffmpeg`/`ffprobe` is available, extract frames (1 fps for slow changes, scene-change for screen recordings) and read them in order. This is the zero-install path and the dependency the rung-2 tools use. For slow changes, use `ffmpeg -i <video> -vf fps=1 stages/media/videos/<slug>/frame_%03d.jpg`; for screen recordings, use `ffmpeg -i <video> -vf "select='gt(scene,0.3)',showinfo" -vsync vfr stages/media/videos/<slug>/frame_%03d.jpg`. If the learner has placed the video in the workspace and you have permission to access and write there, run the extraction yourself; otherwise give the learner the applicable exact one-line command. After running any install or extraction command, verify the artifacts exist before reporting success: list the frame files and the manifest (when the selected workflow produces one), and do not claim success without checking.
+
+**Rung 5 — Text-only.** Use this only if the agent has no image input and no transcript capability. Produce a text-only artifact: a transcript if audio can be transcribed, a written self-critique against the rubric, or an explicit note that video evidence cannot be verified in this environment. If a gate criterion requires video evidence that can never be assessed here, mark that criterion `not applicable in this environment`, exclude it from the scored total and threshold denominator, and record the exclusion in `PROGRESS.md`. Do not ask the learner to keep uploading video that cannot be reviewed.
+
 Stage media lives under the learning-system root at `stages/media/`, never inside a stage folder:
 - Images: `stages/media/images/<descriptive-slug>.<ext>`
 - Video: `stages/media/videos/<descriptive-slug>/` with the original file and, when frames are extracted, `frame_001.jpg`, `frame_002.jpg`, ... in order.
 
 Use a short descriptive slug (for example, `home-row-left-hand` or `stage-001-baseline-attempt`). Link media from the activity with a relative path; do not embed an image or video the learner has not yet produced.
 
-If the evidence channel is video and the learner's agent cannot view video directly, use either (a) extract frames with `ffmpeg -i <video> -vf fps=1 stages/media/videos/<slug>/frame_%03d.jpg` and read them in order, or (b) if the agent has no image input, ask for a written self-critique against the activity checklist. If you have shell or file-write permission and the learner has placed the video in the workspace, run the extraction command yourself and tell the learner what files you created. If you cannot run it, give the exact command and path for the learner to run. Do not imply you can view video or images unless the learner's environment supports it.
+Apply the video-consumption ladder above when the evidence channel is video. Do not imply you can view video or images unless the learner's environment supports it.
 
 **No forward dependencies in learner-facing sequences:** within a stage, phase, or ordered activity, introduce an example, explanation, term, resource, or artifact before asking the learner to use or rely on it. Never direct the learner to material that appears only in a later step or section as if it were already available (for example, “use the worked example below” from an earlier section). If an earlier activity needs that material, include it before or within that activity, or move/defer the activity. Before delivering staged instructions, read them in learner-facing order and audit every activity for dependencies on later content. Table-of-contents links may point ahead for navigation, but are not a substitute for introducing required content first.
 
@@ -249,6 +276,8 @@ Evaluate a gate using the learner's same-stage portfolio as follows:
 5. Keep learner ownership intact: do not create, finish, polish, or fill in the learner's submission. Give criterion-specific feedback and let the learner supply any needed revision. Apply the existing source-verification and privacy rules when evidence involves research or saved artifacts.
 6. Update progress only after evaluating the learner's own evidence. Preserve completed work and prior history, and follow the append-only progress rules. Never mark a gate passed based only on coach-generated work or activity completion.
 
+Record which ladder rung was used for any video evidence, so the pass note states the evidence quality (native video, contact sheet, raw frames, or text-only).
+
 - **On pass (≥ threshold):** count only the learner's own evidence from the gate and accessible earlier activities in that same stage, evaluated using the workflow above. Append a dated pass entry to `PROGRESS.md` using coach-authored event metadata (stage, score/result, and criteria status); do not copy, quote, summarize, or store the answer/artifact content. If the active stage has a checklist, mark `Stage passed` in `00-index.md` (or in the checklist of a legacy single-file stage) and any parent group whose children are complete, then preserve the completed stage packet unchanged. Update the roadmap status to "Passed".
 
   README status update (repository-root README, or the README referenced by root `AGENTS.md`):
@@ -322,3 +351,4 @@ These are rules you must not violate. See [`references/learning-science.md`](ref
 - Rewriting completed stage packets (folder or single file), gate results, or old ledger entries during refresh or backfill.
 - Completing learner-owned active-stage tasks, supplying ready-to-submit answers, researching evidence for a learner-assigned source check, or saving learner work without the required request and prior approval.
 - Creating a second learning workspace in a repository that already has one, overwriting an existing workspace README, ROADMAP, or AGENTS.md learning-workspace section, or appending a second learning-workspace section.
+- Deleting the ffmpeg fallback; claiming a model watched video when it only read frames; installing unnamed packages or running sudo without asking; requiring video evidence the agent cannot read and cannot adapt.
