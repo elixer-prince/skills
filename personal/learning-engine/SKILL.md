@@ -146,6 +146,15 @@ For stage packets generated going forward, if a single practice exercise contain
 
 For stage packets generated going forward, when a practice assignment asks the learner to rank priorities and support each with evidence, acceptable evidence for a priority ranking is one of: (a) a source locator, (b) a pattern across grade levels or units — recurrence, e.g. a unit that appears in all three grades, (c) an assessment weighting taken from the extracted Paper 01 / Paper 02 facts, or (d) a practicum assignment the learner has confirmed. “To confirm” is acceptable for placement-dependent items but does not by itself justify a rank; each rank must tie to at least one of (a)–(d). If the learner has no confirmed assignment and no other evidence available, the correct answer is to say so and rank provisionally rather than guess. Do not rewrite completed stage packets to apply this rule.
 
+When an activity delegates practice to an external tool or site (a typing drill, a language app, a tuner, a practice site), the activity must state an explicit completion condition and what to report back. State one of:
+- a count: complete N drills/tests/sets
+- a duration: practice for X minutes
+- a threshold: reach Y score or accuracy
+
+Then state exactly what the learner should report: the results (scores, times, counts) and one or two observations (what felt hard, what changed). Do not write “practice on this site” without a stopping point.
+
+The agent cannot observe work done inside an external tool; do not claim to have seen the drill. Record the learner's reported results as coach-authored metadata in `PROGRESS.md` (scores/times only, not answer text), and use them to decide whether to advance or repeat.
+
 5. **Gate rubric** — the production gate task plus the per-stage rubric described in Step 4.
 
 **Source-verification rule:** First determine whether source checking is work assigned to the learner. If it is, do not research the source, extract or compare evidence, or decide what the evidence supports. Explain a search and assessment method, give a blank checklist/table or focused prompts, and let the learner make the evidence choices and conclusions. If the learner shares their attempt, point out strengths or gaps and offer targeted revision questions without supplying the judgment. Otherwise, research sources as needed for coach-authored teaching materials or independent learner resource requests, and cite the sources used.
@@ -350,5 +359,6 @@ These are rules you must not violate. See [`references/learning-science.md`](ref
 - Enforcing deadlines, streaks, or calendar-based progression.
 - Rewriting completed stage packets (folder or single file), gate results, or old ledger entries during refresh or backfill.
 - Completing learner-owned active-stage tasks, supplying ready-to-submit answers, researching evidence for a learner-assigned source check, or saving learner work without the required request and prior approval.
+- Pointing the learner at an external practice site with no completion condition or reporting instruction; claiming to have observed external practice the agent could not see.
 - Creating a second learning workspace in a repository that already has one, overwriting an existing workspace README, ROADMAP, or AGENTS.md learning-workspace section, or appending a second learning-workspace section.
 - Deleting the ffmpeg fallback; claiming a model watched video when it only read frames; installing unnamed packages or running sudo without asking; requiring video evidence the agent cannot read and cannot adapt.
