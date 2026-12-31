@@ -60,7 +60,7 @@ One learning workspace per repository. This is a hard rule, not a default.
 Before creating a workspace, check whether the current repository already contains one: look for `learning/*/ROADMAP.md`, or an existing `learning/` directory containing `ROADMAP.md`.
 
 - If a workspace already exists: do NOT create a second one. Do not write a new `ROADMAP.md`, `PROGRESS.md`, `CHANGELOG.md`, `GLOSSARY.md`, `stages/` directory, or workspace README alongside the existing one. Do not append a second `## Learning workspace:` section to root `AGENTS.md`.
-  - Read its `ROADMAP.md` to identify `<existing goal>`. Tell the learner this repository already contains a learning workspace for `<existing goal>` at `<workspace-path>`, and ask them to create the new learning path in a separate repository. Stop and wait for their reply. There is no in-repo override for this rule.
+  - Read its ROADMAP.md to identify {goal-name}. Tell the learner this repository already contains a learning workspace for {goal-name} at {workspace-path}, and ask them to create the new learning path in a separate repository. Stop and wait for their reply. There is no in-repo override for this rule.
 
 Create the learning system in the current repository:
 
