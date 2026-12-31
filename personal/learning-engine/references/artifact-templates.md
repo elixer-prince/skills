@@ -422,6 +422,7 @@ learning/{goal-slug}/
       gate-response.md  learner-owned, separate from the packet; created on first submission
 
 Existing single-file stages such as `stages/STAGE-001.md` remain valid and are not migrated.
+<!-- Include the legacy-format note only when stages/ mixes legacy single-file stages and folder stages. Omit it otherwise. -->
 
 ## Skill
 
