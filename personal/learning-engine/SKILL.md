@@ -64,7 +64,7 @@ Before creating a workspace, check whether the current repository already contai
 
 Create the learning system in the current repository:
 
-- Directory: `learning/<goal-slug>/` at the repository root (e.g., `learning/video-editing/`). This path names the one workspace in the repository.
+- Directory: `learning/{goal-slug}/` at the repository root (e.g., `learning/video-editing/`). This path names the one workspace in the repository.
 - Keep `ROADMAP.md`, `PROGRESS.md`, `CHANGELOG.md`, and `GLOSSARY.md` at the learning-system root. Save every newly generated stage packet in its own folder under `stages/` (for example, `stages/STAGE-001/`). A folder packet contains `00-index.md` and `01-quick-win.md` through `06-references.md`.
 - The five top-level artifact types are `ROADMAP.md`, `PROGRESS.md`, the active stage packet, `CHANGELOG.md`, and `GLOSSARY.md`. The active packet is a folder at `stages/STAGE-XXX/` for new stages, or an existing legacy file at `stages/STAGE-XXX.md`; do not migrate existing single-file packets. Use the shape that exists for the active stage. The learner-owned gate response is separate from the packet.
 - Every file begins with a short HTML-comment header explaining what the file is for and how it may be changed (see [the file templates](references/artifact-templates.md)).

@@ -224,6 +224,9 @@ tracked in the packet's 00-index.md.
 <Concise, usable explanation of the stage's core concepts in short headed chunks. Any worked example or model must use a clearly unrelated topic/example, not the active task's answer. Use plain language, simple diagrams/tables when useful, explain unfamiliar terms on first use, and clearly label optional deeper theory. Avoid dense walls of text.>
 <Include an inline image or diagram here when a visual makes the concept clearer; see the visual-aid rule in SKILL.md.>
 
+### What to expect
+<Write two or three specific, non-generic notes about what will feel hard at this stage and why, tied to this skill (for example, which muscle or habit is being formed, what normal early awkwardness looks like, and what to track). Do not write generic encouragement.>
+
 **Learning guide review:** Reply `Learning guide reviewed` in this chat when you have read this section; no separate file is required. I will record the confirmation and answer any question you include before you continue.
 
 When a concept or instruction relies on a resource, link its natural title or phrase directly to the specific page. Do not leave a named resource as plain text or make the learner scroll to the References part to open it. Every resource linked in the guide must also appear in `06-references.md`.
